@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="he" translate="no" class="notranslate"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google" content="notranslate" />
+<meta name="Description" content=""/>
+	<meta property="og:description" content="Study Tanakh with all your chosen commentaries on one page." />
+	<meta property="og:image" content="https://mg.alhatorah.org/MikraotGedolot/UI/og-image-croppable.png"/>
+<meta property="og:image:width" content="1146" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image" content="https://mg.alhatorah.org/MikraotGedolot/UI/og-image.png"/>
+<meta property="og:image:width" content="691" />
+<meta property="og:image:height" content="362" />
+<title>MikraotGedolot – AlHaTorah.org</title>
+<style>body{display:none}</style><link rel="stylesheet" type="text/css" href="/site.s.18.min.css"/>
+<link rel="stylesheet" type="text/css" href="/site.d.12.min.css"/>
+<style id="longParshanWidth"></style>
+<style id="styleConcordanceForm"></style>
+<style id="styleConcordanceVersesHeight" media="(min-width: 601px)"></style>
+<style id="scrollbar" media="(min-width: 601px)"></style>
+<style id="styleSpecialPage"></style>
+<style id="styleActiveSidepane"></style>
+<style id="styleActiveSidepaneSinglePaneTabMode" media="(min-width: 1020px)"></style>
+<style id="pageScrollProtector"></style>
+<style id="style-font-size"></style>
+<style id="noteResizer-main"></style>
+<style id="noteResizer-parshan"></style>
+<style id="noteResizer-parshan2"></style>
+<style id="paneResizer"></style>
+<style id="footnote-popup-height"></style>
+<style id="style-font-size-parshan-16px" media="screen and (max-width: 1024px)">.parshan{font-size:16px}</style>
+<style id="style-font-size-parshan-17px" media="screen and (min-width: 1025px)">.parshan{font-size:17px}</style>
+</head>
+<body dir="rtl" class="show-Apparatus show-Sources whole-chapter mg">
+<script>if(window.SpeechRecognition||window.webkitSpeechRecognition)document.body.classList.add('voice-search-supported');</script>
+<nav class="navbar topbar">
+	<div class="topbar-container">
+		<div class="topbar-brand">
+					<div class="nav-brand nav-brand-he dropdown">
+			<a class="subbrand dropdown-toggle menu-sandwich close-on-retouch" data-toggle="hoverdown"><div></div></a>
+			<ul class="ml-menu" style="top:40px">
+<li><a href="//alhatorah.org"><span class="mg-lang-he">דף הבית</span><span class="mg-lang-en">Home</span></a></li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">תנ״ך</span><span class="mg-lang-en">Tanakh</span></span>
+				<ul class="ml-menu">
+<li><a href="//alhatorah.org/Main" target="_blank"><span class="mg-lang-he">עיונים</span><span class="mg-lang-en">Topics</span></a></li>
+<li><a href="/" target="_blank"><span class="mg-lang-he">מקראות גדולות</span><span class="mg-lang-en">Mikraot Gedolot</span></a></li>
+<li><a href="//rashi.alhatorah.org" target="_blank"><span class="mg-lang-he">רש״י המפואר</span><span class="mg-lang-en">Rashi HaMefoar</span></a></li>
+<li><a href="//onkelos.alhatorah.org" target="_blank"><span class="mg-lang-he">אונקלוס המפורש</span><span class="mg-lang-en">Onkelos HaMeforash</span></a></li>
+<li><a href="/Concordance" target="_blank"><span class="mg-lang-he">קונקורדנציה</span><span class="mg-lang-en">Concordance</span></a></li>
+<li><a href="/TanakhLab" target="_blank"><span class="mg-lang-he">מעבדת התנ״ך</span><span class="mg-lang-en">Tanakh Lab</span></a></li>
+<li><a href="/Teamim_Tool" target="_blank"><span class="mg-lang-he">מעבדת טעמי המקרא</span><span class="mg-lang-en">Te'amim Lab</span></a></li>
+<li><a href="//mgs.alhatorah.org" target="_blank"><span class="mg-lang-he">מקראות גדולות למלומדים</span><span class="mg-lang-en">Mikraot Gedolot for Scholars</span></a></li>
+<li><a href="//alhatorah.org/Index:Interactive_Study_Modules" target="_blank"><span class="mg-lang-he">לימוד אינטראקטיבי</span><span class="mg-lang-en">Interactive Learning</span></a></li>
+<li><a href="/Tanakh_User_Guide_Index" target="_blank"><span class="mg-lang-he">מדריכים למשתמש</span><span class="mg-lang-en">User Guides</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">משנה ותלמוד</span><span class="mg-lang-en">Mishna & Talmud</span></span>
+				<ul class="ml-menu">
+<li><a href="//mishna.alhatorah.org" target="_blank"><span class="mg-lang-he">משניות גדולות</span><span class="mg-lang-en">Mishnayot Gedolot</span></a></li>
+<li><a href="//tosefta.alhatorah.org" target="_blank"><span class="mg-lang-he">תוספתא גדולה</span><span class="mg-lang-en">Tosefta Gedolah</span></a></li>
+<li><a href="//shas.alhatorah.org" target="_blank"><span class="mg-lang-he">ש״ס המפורש</span><span class="mg-lang-en">Shas HaMeforash</span></a></li>
+<li><a href="//yerushalmi.alhatorah.org" target="_blank"><span class="mg-lang-he">ירושלמי גדול</span><span class="mg-lang-en">Yerushalmi Gadol</span></a></li>
+<li><a href="//rif.alhatorah.org" target="_blank"><span class="mg-lang-he">רי״ף גדול</span><span class="mg-lang-en">Rif Gadol</span></a></li>
+<li><a href="//shas.alhatorah.org/MishnaTalmud_User_Guide_Index" target="_blank"><span class="mg-lang-he">מדריכים למשתמש</span><span class="mg-lang-en">User Guides</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">הלכה</span><span class="mg-lang-en">Halakhah</span></span>
+				<ul class="ml-menu">
+<li><a href="//rambam.alhatorah.org" target="_blank"><span class="mg-lang-he">משנה תורה</span><span class="mg-lang-en">Mishneh Torah</span></a></li>
+<li><a href="//turShulchanArukh.alhatorah.org" target="_blank"><span class="mg-lang-he">טור – שולחן ערוך</span><span class="mg-lang-en">Tur – Shulchan Arukh</span></a></li>
+<li><a href="//tur.alhatorah.org" target="_blank"><span class="mg-lang-he">טור</span><span class="mg-lang-en">Tur</span></a></li>
+<li><a href="//shulchanArukh.alhatorah.org" target="_blank"><span class="mg-lang-he">שולחן ערוך</span><span class="mg-lang-en">Shulchan Arukh</span></a></li>
+<li><a href="/Mitzvot_Table_Module.html" target="_blank"><span class="mg-lang-he">מאגר המצוות</span><span class="mg-lang-en">Mitzvot Database</span></a></li>
+<li><a href="//rambam.alhatorah.org/Halakhah_User_Guide_Index" target="_blank"><span class="mg-lang-he">מדריכים למשתמש</span><span class="mg-lang-en">User Guides</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">סידור והגדה</span><span class="mg-lang-en">Siddur & Haggadah</span></span>
+				<ul class="ml-menu">
+<li><a href="//siddur.alhatorah.org" target="_blank"><span class="mg-lang-he">סידור המפורש</span><span class="mg-lang-en">Siddur HaMeforash</span></a></li>
+<li><a href="//haggadah.alhatorah.org" target="_blank"><span class="mg-lang-he">הגדה גדולה</span><span class="mg-lang-en">Haggadah Gedolah</span></a></li>
+<li><a href="//alhatorah.org/Haggadah:Home" target="_blank"><span class="mg-lang-he">עיוני הגדה</span><span class="mg-lang-en">Haggadah Topics</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">ספרייה שלמה</span><span class="mg-lang-en">Full Library</span></span>
+				<ul class="ml-menu">
+<li><a href="//library.alhatorah.org" target="_blank"><span class="mg-lang-he">ספרייה</span><span class="mg-lang-en">Library</span></a></li>
+<li><a href="//moreh.alhatorah.org" target="_blank"><span class="mg-lang-he">מורה נבוכים</span><span class="mg-lang-en">Moreh Nevukhim</span></a></li>
+<li><a href="/LibraryTools_User_Guide_Index" target="_blank"><span class="mg-lang-he">מדריכים למשתמש</span><span class="mg-lang-en">User Guides</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">כלים</span><span class="mg-lang-en">Tools</span></span>
+				<ul class="ml-menu ml-menu-tools">
+<li><a href="//library.alhatorah.org/Search" target="_blank"><span class="mg-lang-he">חיפוש</span><span class="mg-lang-en">Search</span></a></li>
+<li><a href="/Concordance" target="_blank"><span class="mg-lang-he">קונקורדנציה</span><span class="mg-lang-en">Concordance</span></a></li>
+<li><a href="/Dictionaries" target="_blank"><span class="mg-lang-he">מילונים</span><span class="mg-lang-en">Dictionaries</span></a></li>
+<li><a href="/TanakhLab" target="_blank"><span class="mg-lang-he">מעבדת התנ״ך</span><span class="mg-lang-en">Tanakh Lab</span></a></li>
+<li><a href="/Teamim_Tool" target="_blank"><span class="mg-lang-he">מעבדת טעמי המקרא</span><span class="mg-lang-en">Te'amim Lab</span></a></li>
+<li><a href="/Compare_Lab" target="_blank"><span class="mg-lang-he">מעבדת השוואות</span><span class="mg-lang-en">Compare Lab</span></a></li>
+<li><a href="/Mitzvot_Table_Module.html" target="_blank"><span class="mg-lang-he">מאגר המצוות</span><span class="mg-lang-en">Mitzvot Database</span></a></li>
+<li><a href="//alhatorah.org/Commentators:Home/Map" target="_blank"><span class="mg-lang-he">מפת הפרשנים</span><span class="mg-lang-en">Commentators Map</span></a></li>
+<li><a href="//alhatorah.org/Commentators:Home/Timeline" target="_blank"><span class="mg-lang-he">ציר זמן של הפרשנים</span><span class="mg-lang-en">Commentators Timeline</span></a></li>
+<li><a href="/LibraryTools_User_Guide_Index" target="_blank"><span class="mg-lang-he">מדריכים למשתמש</span><span class="mg-lang-en">User Guides</span></a></li>
+				</ul>
+				</li>
+				<li><span data-toggle="ml-menu" class="a"><span class="mg-lang-he">אודות</span><span class="mg-lang-en">About</span></span>
+				<ul class="ml-menu ml-menu-about">
+<li><a href="/Who_We_Are" target="_blank"><span class="mg-lang-he">מי אנחנו</span><span class="mg-lang-en">Who We Are</span></a></li>
+<li><a href="//alhatorah.org/About:Our_Mission" target="_blank"><span class="mg-lang-he">חזון</span><span class="mg-lang-en">Our Mission</span></a></li>
+<li class="page-specific"><a class="mg-guide-link" href="/User_Guide"><span class="mg-lang-he">מדריך למשתמש</span><span class="mg-lang-en">User Guide</span></a><a class="lexical-item" href="/Concordance_Guide"><span class="mg-lang-he">מדריך למשתמש</span><span class="mg-lang-en">User Guide</span></a><a class="search-item" href="/Search_Guide"><span class="mg-lang-he">מדריך למשתמש</span><span class="mg-lang-en">User Guide</span></a><a class="keywords-item" href="/Keywords_Guide"><span class="mg-lang-he">מדריך למשתמש</span><span class="mg-lang-en">User Guide</span></a><a class="tanakhlab-item" href="/TanakhLab_Guide"><span class="mg-lang-he">מדריך למשתמש</span><span class="mg-lang-en">User Guide</span></a></li>
+<li><a href="/Editions" target="_blank"><span class="mg-lang-he">מהדורות</span><span class="mg-lang-en">Editions</span></a></li>
+<li><a href="//alhatorah.org/About:Terms_of_Use" target="_blank"><span class="mg-lang-he">תנאי שימוש</span><span class="mg-lang-en">Terms of Use</span></a></li>
+<li><a href="//alhatorah.org/About:Downloads" target="_blank"><span class="mg-lang-he">הורדות</span><span class="mg-lang-en">Downloads</span></a></li>
+<li><a href="/Contact_Us" target="_blank"><span class="mg-lang-he">צרו קשר</span><span class="mg-lang-en">Contact Us</span></a></li>
+<li><a href="/Subscribe" target="_blank"><span class="mg-lang-he">הירשמו</span><span class="mg-lang-en">Subscribe</span></a></li>
+<li><a href="/Donations" target="_blank"><span class="mg-lang-he">תרמו</span><span class="mg-lang-en">Donate</span></a></li>
+				</ul>
+				</li>				<li class="print"><a onclick="print()" ontouchend="print()"><span class="mg-lang-he">הדפס</span><span class="mg-lang-en">Print</span></a></li>
+								<li id="wiki-parashah-or-sefer"><a></a></li>
+							</ul>
+		</div>
+			<div class="brand"><a href="//alhatorah.org"><span class="subbrand mg-lang-he">על־התורה</span><span class="subbrand mg-lang-en">ALHATORAH<span class="brand-org">.ORG</span></span></a></div>
+		</div>
+		<div class="topbar-search">
+			<form method="get" class="chapter-input-form">
+				<button type="submit" class="icon-search"><span class="visuallyhidden">go</span></button>
+				<button type="button" class="voice-search-btn">
+					<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M6 11v1a6 6 0 0 0 12 0v-1"/><line x1="12" y1="18" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+					<span class="visuallyhidden mg-lang-he">חיפוש קולי</span>
+					<span class="visuallyhidden mg-lang-en">Voice search</span>
+				</button>
+				<label>
+					<span class="mg-lang-en visuallyhidden">Enter search words or book and chapter</span>
+					<span class="mg-lang-he visuallyhidden">הכנס מילות חיפוש או ספר ופרק</span>
+					<input type="text" data-placeholder-he="חיפוש" data-placeholder-en="Search" />
+				</label>
+			</form>
+		</div>
+		<button type="button" class="topbar-search-toggle topbar-icon" data-title-he="חיפוש" data-title-en="Search">
+			<span class="visuallyhidden mg-lang-he">חיפוש</span>
+			<span class="visuallyhidden mg-lang-en">Search</span>
+		</button>
+		<div class="nav-location">
+			<div class="parshan-mode-container">
+				<div class="parshan-mode-toggle topbar-icon"></div>
+				<div class="parshan-mode-container-half">
+					<div class="parshan-mode mode-MG topbar-icon" data-title-he="מקראות גדולות" data-title-en="Mikraot Gedolot"></div>
+					<div class="parshan-mode mode-SP3 topbar-icon" data-title-he="טקסט + שני פירושים" data-title-en="Text and two Parshanim"></div>
+				</div>
+				<div class="parshan-mode-container-half">
+					<div class="parshan-mode mode-SP topbar-icon" data-title-he="טקסט + פירוש אחד" data-title-en="Text and one Parshan"></div>
+					<div class="parshan-mode mode-SP1 topbar-icon" data-title-he="החלף בין טקסט ופירוש" data-title-en="Switch between text and Parshan"></div>
+				</div>
+					<div class="pane-mode analyze mode-both-panes topbar-icon" data-title-he="תצוגה במסך אחד" data-title-en="Display both text and table"></div>
+				<div class="pane-mode analyze mode-one-pane topbar-icon" data-title-he="תצוגת טקסט וטבלה בנפרד" data-title-en="Display text and table separately"></div>
+				<div class="pane-mode compare mode-analyze topbar-icon" data-title-he="ניתוח טקסט אחד" data-title-en="Analyze One Text"></div>
+				<div class="pane-mode mode-compare topbar-icon" data-title-he="השוואת שני טקסטים" data-title-en="Compare Two Texts"></div>
+					<div class="single-pane-mode mode-right-pane topbar-icon"></div>
+				<div class="single-pane-mode mode-left-pane topbar-icon"></div>
+			</div>
+			<div class="topbar-center">
+					<a onclick="return false;"><div class="verse-scroll verse-scroll-prev topbar-icon" id="prevChapter"></div></a>
+					<a onclick="return false;"><div class="verse-scroll verse-scroll-prev topbar-icon" id="prevVerse"></div></a>
+					<div class="nav-book" id="selectChapter" data-title-main-he="בחרו פרק או פסוק" data-title-main-en="Select Chapter or Verse"></div>
+					<div class="nav-location-text"></div>
+					<div class="nav-gear" id="selectParshanim" data-title-main-he="בחרו פרשנים" data-title-main-en="Select Parshanim"></div>
+					<a onclick="return false;"><div class="verse-scroll verse-scroll-next topbar-icon" id="nextVerse"></div></a>
+					<a onclick="return false;"><div class="verse-scroll verse-scroll-next topbar-icon" id="nextChapter"></div></a>
+				</div>
+			<div class="topbar-additional">
+				<div class="parshan-zoom parshan-zoom-in topbar-icon" data-title-he="הגדלת פונט" data-title-en="Enlarge font"></div>
+				<div class="parshan-zoom parshan-zoom-out topbar-icon" data-title-he="הקטנת פונט" data-title-en="Reduce font"></div>
+				<a target="_blank"><div class="lab-icon lab-icon-tanakh-lab topbar-icon" data-title-he="מעבדת התנ״ך" data-title-en="Tanakh Lab"></div></a>
+				<a target="_blank"><div class="lab-icon lab-icon-teamim-lab topbar-icon" data-title-he="מעבדת טעמים" data-title-en="Teamim Lab"></div></a>
+			</div>
+		</div>
+	</div>
+</nav>
+<div class="tutorial-player">
+	<div class="mg-dlg fade" tabindex="-1">
+		<div class="mg-dlg-topbar">
+			<a class="close">×</a>			<div class="mg-dlg-headline">Mikraot Gedolot Tutorial</div>
+		</div>
+		<div class="mg-dlg-main"></div>
+	</div>
+</div>
+<div class="nav-place"><div class="options-place mg-dlg fade" tabindex=-1>
+	<a class="close">×</a>	<div class="lang-toggle-basic"><span style="font-size:.8em">E/</span>ע</div>
+	<div class="options-heading" style="margin-top:7px"><span class="mg-lang-he">בחרו טקסט<span class="for-tanakhlab"> במקראות גדולות</span></span><span class="mg-lang-en">Select Text<span class="for-tanakhlab"> in the Mikraot Gedolot</span></span></div>
+ 	<ol class="options-place-list options-place-bookGroup">
+		<li data-value="1" class="options-place-selected"><span class="mg-lang-he">תורה</span><span class="mg-lang-en">Torah</span></li><li data-value="2"><span class="mg-lang-he">נביאים</span><span class="mg-lang-en">Neviim</span></li><li data-value="3"><span class="mg-lang-he">כתובים</span><span class="mg-lang-en">Ketuvim</span></li>
+	</ol>
+ 	<ol class="options-place-list options-place-book"></ol>
+	<ol class="options-place-list options-place-parashah-or-chapter">
+		<li id="select-parashah" data-value="parashah"><span class="mg-lang-he">בחרו פרשה</span><span class="mg-lang-en">Choose a Parashah</span></li>
+		<li id="select-chapter" data-value="chapter"><span class="mg-lang-he">בחרו פרק<span class="select-shalem"> שלם</span></span><span class="mg-lang-en">Choose a<span class="select-shalem"> full</span> chapter</span></li>
+		<li id="select-verse" data-value="verse"><span class="mg-lang-he">בחרו פסוק</span><span class="mg-lang-en">Choose a verse</span></li>
+	</ol>
+	<ol class="options-place-list options-place-parashah"></ol>
+	<ol class="options-place-list options-place-chapter"></ol>
+	<input type="button" id="perekShalemBtn" data-btn-value-he="פרק שלם" data-btn-value-en="Full Chapter" class="hide"/>
+	<ol class="options-place-list options-place-verse"></ol>
+</div></div>
+<div class="nav-layout torah"><div class="options-layout mg-dlg fade" tabindex=-1>
+	<a class="close">×</a>  <div class="lang-toggle-basic"><span style="font-size:.8em">E/</span>ע</div>
+  <div class="special">
+  </div>
+  <div class="standard">
+	<div class="options-heading"><span class="mg-lang-he">בחרו פרשנים</span><span class="mg-lang-en">Select Commentators</span></div>
+	<div class="options-parshanim options-layout-checkboxes">
+<input type="checkbox" id="biblical-parallelsCheck" class="options-parshan-check biblical-parallelsCheck" data-parshan="biblical-parallels"/><label class="options-parshan-label" for="biblical-parallelsCheck"><span class="mg-lang-he">מקבילות במקרא</span><span class="mg-lang-en">Biblical Parallels</span></label>
+<input type="checkbox" id="mitzvot-linksCheck" class="options-parshan-check mitzvot-linksCheck torah" data-parshan="mitzvot-links"/><label class="options-parshan-label" for="mitzvot-linksCheck"><span class="mg-lang-he">מוני המצוות</span><span class="mg-lang-en">Mitzvot Links</span></label>
+<input type="checkbox" id="audioCheck" class="options-parshan-check audioCheck" data-parshan="audio"/><label class="options-parshan-label" for="audioCheck"><span class="mg-lang-he">אודיו</span><span class="mg-lang-en">Audio</span></label>
+<input type="checkbox" id="olam-hamikraCheck" class="options-parshan-check olam-hamikraCheck" data-parshan="olam-hamikra"/><label class="options-parshan-label" for="olam-hamikraCheck"><span class="mg-lang-he">עולם המקרא</span><span class="mg-lang-en">Olam HaMikra</span></label>
+<input type="checkbox" id="collected-articlesCheck" class="options-parshan-check collected-articlesCheck english-collected-articlesCheck" data-parshan="collected-articles,english-collected-articles"/><label class="options-parshan-label" for="collected-articlesCheck"><span class="mg-lang-he">אסופת מאמרים</span><span class="mg-lang-en">Collected Articles</span></label>
+<input type="checkbox" id="torah-shelemahCheck" class="options-parshan-check torah-shelemahCheck torah" data-parshan="torah-shelemah"/><label class="options-parshan-label" for="torah-shelemahCheck"><span class="mg-lang-he">תורה שלמה</span><span class="mg-lang-en">Torah Shelemah</span></label>
+<input type="checkbox" id="hebrew-translationCheck" class="options-parshan-check hebrew-translationCheck nakh" data-parshan="hebrew-translation"/><label class="options-parshan-label" for="hebrew-translationCheck"><span class="mg-lang-he">תרגום עברי</span><span class="mg-lang-en">Hebrew Translation</span></label>
+<input type="checkbox" id="midreshei-halakhahCheck" class="options-parshan-check midreshei-halakhahCheck mekhilta-derabbi-yishmael-shemotCheck english-mekhilta-derabbi-yishmael-shemotCheck mekhilta-derashbi-shemotCheck sifra-vayikraCheck english-sifra-vayikraCheck sifre-bemidbarCheck english-sifre-bemidbarCheck sifre-devarimCheck english-sifre-devarimCheck sifre-zutaCheck midrash-tannaimCheck torah" data-parshan="midreshei-halakhah,mekhilta-derabbi-yishmael-shemot,english-mekhilta-derabbi-yishmael-shemot,mekhilta-derashbi-shemot,sifra-vayikra,english-sifra-vayikra,sifre-bemidbar,english-sifre-bemidbar,sifre-devarim,english-sifre-devarim,sifre-zuta,midrash-tannaim"/><label class="options-parshan-label" for="midreshei-halakhahCheck"><span class="mg-lang-he">מדרשי הלכה</span><span class="mg-lang-en">Midreshei Halakhah</span></label>
+<input type="checkbox" id="targum-onkelosCheck" class="options-parshan-check targum-onkelosCheck english-targum-onkelosCheck torah" data-parshan="targum-onkelos,english-targum-onkelos"/><label class="options-parshan-label" for="targum-onkelosCheck"><span class="mg-lang-he">תרגום אונקלוס</span><span class="mg-lang-en">Targum Onkelos</span></label>
+<input type="checkbox" id="parshegenCheck" class="options-parshan-check parshegenCheck torah" data-parshan="parshegen"/><label class="options-parshan-label" for="parshegenCheck"><span class="mg-lang-he">פרשגן</span><span class="mg-lang-en">Parshegen</span></label>
+<input type="checkbox" id="targum-yerushalmi-neofitiCheck" class="options-parshan-check targum-yerushalmi-neofitiCheck torah" data-parshan="targum-yerushalmi-neofiti"/><label class="options-parshan-label" for="targum-yerushalmi-neofitiCheck"><span class="mg-lang-he">תרגום ירושלמי (ניאופיטי)</span><span class="mg-lang-en">Targum Yerushalmi (Neofiti)</span></label>
+<input type="checkbox" id="targum-yerushalmi-yonatanCheck" class="options-parshan-check targum-yerushalmi-yonatanCheck english-targum-yerushalmi-yonatanCheck torah" data-parshan="targum-yerushalmi-yonatan,english-targum-yerushalmi-yonatan"/><label class="options-parshan-label" for="targum-yerushalmi-yonatanCheck"><span class="mg-lang-he">תרגום ירושלמי (יונתן)</span><span class="mg-lang-en">Targum Yerushalmi (Yonatan)</span></label>
+<input type="checkbox" id="targum-yerushalmi-fragmentaryCheck" class="options-parshan-check targum-yerushalmi-fragmentaryCheck english-targum-yerushalmi-fragmentaryCheck torah" data-parshan="targum-yerushalmi-fragmentary,english-targum-yerushalmi-fragmentary"/><label class="options-parshan-label" for="targum-yerushalmi-fragmentaryCheck"><span class="mg-lang-he">תרגום ירושלמי (קטעים)</span><span class="mg-lang-en">Targum Yerushalmi (Fragmentary)</span></label>
+<input type="checkbox" id="targum-yerushalmi-fragmentary-ms-parisCheck" class="options-parshan-check targum-yerushalmi-fragmentary-ms-parisCheck torah" data-parshan="targum-yerushalmi-fragmentary-ms-paris"/><label class="options-parshan-label" for="targum-yerushalmi-fragmentary-ms-parisCheck"><span class="mg-lang-he">תרגום ירושלמי (קטעים) כ״י פריס</span><span class="mg-lang-en">Targum Yerushalmi (Fragmentary) MS Paris</span></label>
+<input type="checkbox" id="targumCheck" class="options-parshan-check targumCheck targum-yonatanCheck targum-ketuvimCheck english-targum-ketuvimCheck first-targum-of-megillat-estherCheck second-targum-of-megillat-estherCheck english-second-targum-of-megillat-estherCheck toseftot-targumCheck nakh" data-parshan="targum,targum-yonatan,targum-ketuvim,english-targum-ketuvim,first-targum-of-megillat-esther,second-targum-of-megillat-esther,english-second-targum-of-megillat-esther,toseftot-targum"/><label class="options-parshan-label" for="targumCheck"><span class="mg-lang-he">תרגום</span><span class="mg-lang-en">Targum</span></label>
+<input type="checkbox" id="bereshit-rabbahCheck" class="options-parshan-check bereshit-rabbahCheck" data-parshan="bereshit-rabbah"/><label class="options-parshan-label" for="bereshit-rabbahCheck"><span class="mg-lang-he">בראשית רבה</span><span class="mg-lang-en">Bereshit Rabbah</span></label>
+<input type="checkbox" id="shemot-rabbahCheck" class="options-parshan-check shemot-rabbahCheck" data-parshan="shemot-rabbah"/><label class="options-parshan-label" for="shemot-rabbahCheck"><span class="mg-lang-he">שמות רבה</span><span class="mg-lang-en">Shemot Rabbah</span></label>
+<input type="checkbox" id="vayikra-rabbahCheck" class="options-parshan-check vayikra-rabbahCheck" data-parshan="vayikra-rabbah"/><label class="options-parshan-label" for="vayikra-rabbahCheck"><span class="mg-lang-he">ויקרא רבה</span><span class="mg-lang-en">Vayikra Rabbah</span></label>
+<input type="checkbox" id="bemidbar-rabbahCheck" class="options-parshan-check bemidbar-rabbahCheck" data-parshan="bemidbar-rabbah"/><label class="options-parshan-label" for="bemidbar-rabbahCheck"><span class="mg-lang-he">במדבר רבה</span><span class="mg-lang-en">Bemidbar Rabbah</span></label>
+<input type="checkbox" id="devarim-rabbahCheck" class="options-parshan-check devarim-rabbahCheck" data-parshan="devarim-rabbah"/><label class="options-parshan-label" for="devarim-rabbahCheck"><span class="mg-lang-he">דברים רבה</span><span class="mg-lang-en">Devarim Rabbah</span></label>
+<input type="checkbox" id="shir-hashirim-rabbahCheck" class="options-parshan-check shir-hashirim-rabbahCheck" data-parshan="shir-hashirim-rabbah"/><label class="options-parshan-label" for="shir-hashirim-rabbahCheck"><span class="mg-lang-he">שיר השירים רבה</span><span class="mg-lang-en">Shir HaShirim Rabbah</span></label>
+<input type="checkbox" id="rut-rabbahCheck" class="options-parshan-check rut-rabbahCheck" data-parshan="rut-rabbah"/><label class="options-parshan-label" for="rut-rabbahCheck"><span class="mg-lang-he">רות רבה</span><span class="mg-lang-en">Rut Rabbah</span></label>
+<input type="checkbox" id="rut-rabbah-lernerCheck" class="options-parshan-check rut-rabbah-lernerCheck" data-parshan="rut-rabbah-lerner"/><label class="options-parshan-label" for="rut-rabbah-lernerCheck"><span class="mg-lang-he">רות רבה (לרנר)</span><span class="mg-lang-en">Rut Rabbah (Lerner)</span></label>
+<input type="checkbox" id="eikhah-rabbahCheck" class="options-parshan-check eikhah-rabbahCheck" data-parshan="eikhah-rabbah"/><label class="options-parshan-label" for="eikhah-rabbahCheck"><span class="mg-lang-he">איכה רבה</span><span class="mg-lang-en">Eikhah Rabbah</span></label>
+<input type="checkbox" id="kohelet-rabbahCheck" class="options-parshan-check kohelet-rabbahCheck" data-parshan="kohelet-rabbah"/><label class="options-parshan-label" for="kohelet-rabbahCheck"><span class="mg-lang-he">קהלת רבה</span><span class="mg-lang-en">Kohelet Rabbah</span></label>
+<input type="checkbox" id="esther-rabbahCheck" class="options-parshan-check esther-rabbahCheck" data-parshan="esther-rabbah"/><label class="options-parshan-label" for="esther-rabbahCheck"><span class="mg-lang-he">אסתר רבה</span><span class="mg-lang-en">Esther Rabbah</span></label>
+<input type="checkbox" id="tanchumaCheck" class="options-parshan-check tanchumaCheck english-tanchumaCheck torah" data-parshan="tanchuma,english-tanchuma"/><label class="options-parshan-label" for="tanchumaCheck"><span class="mg-lang-he">מדרש תנחומא</span><span class="mg-lang-en">Tanchuma</span></label>
+<input type="checkbox" id="tanchuma-buberCheck" class="options-parshan-check tanchuma-buberCheck english-tanchuma-buberCheck torah" data-parshan="tanchuma-buber,english-tanchuma-buber"/><label class="options-parshan-label" for="tanchuma-buberCheck"><span class="mg-lang-he">מדרש תנחומא (בובר)</span><span class="mg-lang-en">Tanchuma (Buber)</span></label>
+<input type="checkbox" id="midrash-shemuelCheck" class="options-parshan-check midrash-shemuelCheck" data-parshan="midrash-shemuel"/><label class="options-parshan-label" for="midrash-shemuelCheck"><span class="mg-lang-he">מדרש שמואל</span><span class="mg-lang-en">Midrash Shemuel</span></label>
+<input type="checkbox" id="midrash-mishleiCheck" class="options-parshan-check midrash-mishleiCheck" data-parshan="midrash-mishlei"/><label class="options-parshan-label" for="midrash-mishleiCheck"><span class="mg-lang-he">מדרש משלי</span><span class="mg-lang-en">Midrash Mishlei</span></label>
+<input type="checkbox" id="midrash-tehillimCheck" class="options-parshan-check midrash-tehillimCheck" data-parshan="midrash-tehillim"/><label class="options-parshan-label" for="midrash-tehillimCheck"><span class="mg-lang-he">מדרש תהלים</span><span class="mg-lang-en">Midrash Tehillim</span></label>
+<input type="checkbox" id="midrash-zutaCheck" class="options-parshan-check midrash-zutaCheck midrash-zuta-shir-hashirimCheck midrash-zuta-rutCheck midrash-zuta-eikhahCheck midrash-zuta-koheletCheck nakh" data-parshan="midrash-zuta,midrash-zuta-shir-hashirim,midrash-zuta-rut,midrash-zuta-eikhah,midrash-zuta-kohelet"/><label class="options-parshan-label" for="midrash-zutaCheck"><span class="mg-lang-he">מדרש זוטא</span><span class="mg-lang-en">Midrash Zuta</span></label>
+<input type="checkbox" id="midrash-abba-gurionCheck" class="options-parshan-check midrash-abba-gurionCheck midrash-panim-acherim-version-1Check midrash-panim-acherim-version-2Check" data-parshan="midrash-abba-gurion,midrash-panim-acherim-version-1,midrash-panim-acherim-version-2"/><label class="options-parshan-label" for="midrash-abba-gurionCheck"><span class="mg-lang-he">מדרש אבא גוריון</span><span class="mg-lang-en">Midrash Abba Gurion</span></label>
+<input type="checkbox" id="bereshit-rabbatiCheck" class="options-parshan-check bereshit-rabbatiCheck torah" data-parshan="bereshit-rabbati"/><label class="options-parshan-label" for="bereshit-rabbatiCheck"><span class="mg-lang-he">בראשית רבתי</span><span class="mg-lang-en">Bereshit Rabbati</span></label>
+<input type="checkbox" id="midrash-aggadah-buberCheck" class="options-parshan-check midrash-aggadah-buberCheck torah" data-parshan="midrash-aggadah-buber"/><label class="options-parshan-label" for="midrash-aggadah-buberCheck"><span class="mg-lang-he">מדרש אגדה (בובר)</span><span class="mg-lang-en">Midrash Aggadah (Buber)</span></label>
+<input type="checkbox" id="yalkut-shimoniCheck" class="options-parshan-check yalkut-shimoniCheck" data-parshan="yalkut-shimoni"/><label class="options-parshan-label" for="yalkut-shimoniCheck"><span class="mg-lang-he">ילקוט שמעוני</span><span class="mg-lang-en">Yalkut Shimoni</span></label>
+<input type="checkbox" id="zoharCheck" class="options-parshan-check zoharCheck" data-parshan="zohar"/><label class="options-parshan-label" for="zoharCheck"><span class="mg-lang-he">זוהר</span><span class="mg-lang-en">Zohar</span></label>
+<input type="checkbox" id="aggan-hasahar-collected-from-zoharCheck" class="options-parshan-check aggan-hasahar-collected-from-zoharCheck" data-parshan="aggan-hasahar-collected-from-zohar"/><label class="options-parshan-label" for="aggan-hasahar-collected-from-zoharCheck"><span class="mg-lang-he">אגן הסהר - מלוקט מספר הזהר</span><span class="mg-lang-en">Aggan HaSahar - Collected from Zohar</span></label>
+<input type="checkbox" id="r-saadia-gaon-tafsirCheck" class="options-parshan-check r-saadia-gaon-tafsirCheck" data-parshan="r-saadia-gaon-tafsir"/><label class="options-parshan-label" for="r-saadia-gaon-tafsirCheck"><span class="mg-lang-he">רס״ג תפסיר</span><span class="mg-lang-en">Rasag Tafsir</span></label>
+<input type="checkbox" id="neveh-shalomCheck" class="options-parshan-check neveh-shalomCheck" data-parshan="neveh-shalom"/><label class="options-parshan-label" for="neveh-shalomCheck"><span class="mg-lang-he">נוה שלום</span><span class="mg-lang-en">Neveh Shalom</span></label>
+<input type="checkbox" id="rav-kapach-notes-on-tafsir-rasagCheck" class="options-parshan-check rav-kapach-notes-on-tafsir-rasagCheck" data-parshan="rav-kapach-notes-on-tafsir-rasag"/><label class="options-parshan-label" for="rav-kapach-notes-on-tafsir-rasagCheck"><span class="mg-lang-he">הערות הרב קאפח על תפסיר רס״ג</span><span class="mg-lang-en">Rav Kapach Notes on Tafsir Rasag</span></label>
+<input type="checkbox" id="r-saadia-gaon-commentaryCheck" class="options-parshan-check r-saadia-gaon-commentaryCheck english-r-saadia-gaon-commentaryCheck" data-parshan="r-saadia-gaon-commentary,english-r-saadia-gaon-commentary"/><label class="options-parshan-label" for="r-saadia-gaon-commentaryCheck"><span class="mg-lang-he">רס״ג פירוש</span><span class="mg-lang-en">Rasag Commentary</span></label>
+<input type="checkbox" id="beit-midrash-of-r-saadia-gaonCheck" class="options-parshan-check beit-midrash-of-r-saadia-gaonCheck nakh" data-parshan="beit-midrash-of-r-saadia-gaon"/><label class="options-parshan-label" for="beit-midrash-of-r-saadia-gaonCheck"><span class="mg-lang-he">מבית מדרשו של רס״ג</span><span class="mg-lang-en">Beit Midrash of R. Saadia Gaon</span></label>
+<input type="checkbox" id="attributed-to-student-of-r-saadia-gaonCheck" class="options-parshan-check attributed-to-student-of-r-saadia-gaonCheck nakh" data-parshan="attributed-to-student-of-r-saadia-gaon"/><label class="options-parshan-label" for="attributed-to-student-of-r-saadia-gaonCheck"><span class="mg-lang-he">מיוחס לתלמיד רס״ג</span><span class="mg-lang-en">Attributed to Student of R. Saadia Gaon</span></label>
+<input type="checkbox" id="r-shemuel-b-chofni-gaonCheck" class="options-parshan-check r-shemuel-b-chofni-gaonCheck" data-parshan="r-shemuel-b-chofni-gaon"/><label class="options-parshan-label" for="r-shemuel-b-chofni-gaonCheck"><span class="mg-lang-he">ר׳ שמואל בן חפני גאון</span><span class="mg-lang-en">R. Shemuel b. Chofni Gaon</span></label>
+<input type="checkbox" id="torat-hageonimCheck" class="options-parshan-check torat-hageonimCheck" data-parshan="torat-hageonim"/><label class="options-parshan-label" for="torat-hageonimCheck"><span class="mg-lang-he">תורת הגאונים</span><span class="mg-lang-en">Torat HaGeonim</span></label>
+<input type="checkbox" id="r-chananelCheck" class="options-parshan-check r-chananelCheck" data-parshan="r-chananel"/><label class="options-parshan-label" for="r-chananelCheck"><span class="mg-lang-he">ר׳ חננאל</span><span class="mg-lang-en">R. Chananel</span></label>
+<input type="checkbox" id="collected-from-r-yonah-ibn-janachCheck" class="options-parshan-check collected-from-r-yonah-ibn-janachCheck" data-parshan="collected-from-r-yonah-ibn-janach"/><label class="options-parshan-label" for="collected-from-r-yonah-ibn-janachCheck"><span class="mg-lang-he">ליקוט מר׳ יונה אבן ג׳נאח</span><span class="mg-lang-en">Collected from R. Yonah ibn Janach</span></label>
+<input type="checkbox" id="r-yitzchak-ibn-giatCheck" class="options-parshan-check r-yitzchak-ibn-giatCheck" data-parshan="r-yitzchak-ibn-giat"/><label class="options-parshan-label" for="r-yitzchak-ibn-giatCheck"><span class="mg-lang-he">ר׳ יצחק אבן גיאת</span><span class="mg-lang-en">R. Yitzchak ibn Giat</span></label>
+<input type="checkbox" id="r-moshe-ibn-chiquitillaCheck" class="options-parshan-check r-moshe-ibn-chiquitillaCheck english-r-moshe-ibn-chiquitillaCheck" data-parshan="r-moshe-ibn-chiquitilla,english-r-moshe-ibn-chiquitilla"/><label class="options-parshan-label" for="r-moshe-ibn-chiquitillaCheck"><span class="mg-lang-he">ר׳ משה אבן ג׳יקטילה</span><span class="mg-lang-en">R. Moshe ibn Chiquitilla</span></label>
+<input type="checkbox" id="r-yehuda-ibn-balaamCheck" class="options-parshan-check r-yehuda-ibn-balaamCheck" data-parshan="r-yehuda-ibn-balaam"/><label class="options-parshan-label" for="r-yehuda-ibn-balaamCheck"><span class="mg-lang-he">ר׳ יהודה אבן בלעם</span><span class="mg-lang-en">R. Yehuda ibn Balaam</span></label>
+<input type="checkbox" id="rashiCheck" class="options-parshan-check rashiCheck english-rashiCheck attributed-to-rashiCheck english-attributed-to-rashiCheck" data-parshan="rashi,english-rashi,attributed-to-rashi,english-attributed-to-rashi"/><label class="options-parshan-label" for="rashiCheck"><span class="mg-lang-he">רש״י</span><span class="mg-lang-en">Rashi</span></label>
+<input type="checkbox" id="lekach-tovCheck" class="options-parshan-check lekach-tovCheck" data-parshan="lekach-tov"/><label class="options-parshan-label" for="lekach-tovCheck"><span class="mg-lang-he">לקח טוב</span><span class="mg-lang-en">Lekach Tov</span></label>
+<input type="checkbox" id="seikhel-tovCheck" class="options-parshan-check seikhel-tovCheck torah" data-parshan="seikhel-tov"/><label class="options-parshan-label" for="seikhel-tovCheck"><span class="mg-lang-he">שכל טוב</span><span class="mg-lang-en">Seikhel Tov</span></label>
+<input type="checkbox" id="r-yosef-karaCheck" class="options-parshan-check r-yosef-kara-glosses-on-rashiCheck r-yosef-karaCheck r-yosef-kara-first-commentaryCheck english-r-yosef-kara-first-commentaryCheck r-yosef-kara-second-commentaryCheck english-r-yosef-kara-second-commentaryCheck r-yosef-kara-third-commentaryCheck" data-parshan="r-yosef-kara-glosses-on-rashi,r-yosef-kara,r-yosef-kara-first-commentary,english-r-yosef-kara-first-commentary,r-yosef-kara-second-commentary,english-r-yosef-kara-second-commentary,r-yosef-kara-third-commentary"/><label class="options-parshan-label" for="r-yosef-karaCheck"><span class="mg-lang-he">ר״י קרא</span><span class="mg-lang-en">R. Yosef Kara</span></label>
+<input type="checkbox" id="rashbamCheck" class="options-parshan-check rashbamCheck english-rashbamCheck rashbam-reconstructedCheck" data-parshan="rashbam,english-rashbam,rashbam-reconstructed"/><label class="options-parshan-label" for="rashbamCheck"><span class="mg-lang-he">רשב״ם</span><span class="mg-lang-en">Rashbam</span></label>
+<input type="checkbox" id="attributed-to-rashbamCheck" class="options-parshan-check attributed-to-rashbamCheck english-attributed-to-rashbamCheck nakh" data-parshan="attributed-to-rashbam,english-attributed-to-rashbam"/><label class="options-parshan-label" for="attributed-to-rashbamCheck"><span class="mg-lang-he">מיוחס לרשב״ם</span><span class="mg-lang-en">Attributed to Rashbam</span></label>
+<input type="checkbox" id="dayyakot-lerashbamCheck" class="options-parshan-check dayyakot-lerashbamCheck" data-parshan="dayyakot-lerashbam"/><label class="options-parshan-label" for="dayyakot-lerashbamCheck"><span class="mg-lang-he">דייקות לרשב״ם</span><span class="mg-lang-en">Dayyakot LeRashbam</span></label>
+<input type="checkbox" id="ibn-ezraCheck" class="options-parshan-check ibn-ezraCheck english-ibn-ezraCheck ibn-ezra-first-commentaryCheck english-ibn-ezra-first-commentaryCheck ibn-ezra-second-commentaryCheck english-ibn-ezra-second-commentaryCheck ibn-ezra-third-commentaryCheck english-ibn-ezra-third-commentaryCheck ibn-ezra-lexical-commentaryCheck english-ibn-ezra-lexical-commentaryCheck ibn-ezra-explanation-of-the-meaningCheck english-ibn-ezra-explanation-of-the-meaningCheck ibn-ezra-first-commentary-lexicalCheck english-ibn-ezra-first-commentary-lexicalCheck ibn-ezra-first-commentary-peshatCheck english-ibn-ezra-first-commentary-peshatCheck ibn-ezra-first-commentary-midrashCheck english-ibn-ezra-first-commentary-midrashCheck ibn-ezra-second-commentary-lexicalCheck english-ibn-ezra-second-commentary-lexicalCheck ibn-ezra-second-commentary-peshatCheck english-ibn-ezra-second-commentary-peshatCheck ibn-ezra-second-commentary-midrashCheck english-ibn-ezra-second-commentary-midrashCheck" data-parshan="ibn-ezra,english-ibn-ezra,ibn-ezra-first-commentary,english-ibn-ezra-first-commentary,ibn-ezra-second-commentary,english-ibn-ezra-second-commentary,ibn-ezra-third-commentary,english-ibn-ezra-third-commentary,ibn-ezra-lexical-commentary,english-ibn-ezra-lexical-commentary,ibn-ezra-explanation-of-the-meaning,english-ibn-ezra-explanation-of-the-meaning,ibn-ezra-first-commentary-lexical,english-ibn-ezra-first-commentary-lexical,ibn-ezra-first-commentary-peshat,english-ibn-ezra-first-commentary-peshat,ibn-ezra-first-commentary-midrash,english-ibn-ezra-first-commentary-midrash,ibn-ezra-second-commentary-lexical,english-ibn-ezra-second-commentary-lexical,ibn-ezra-second-commentary-peshat,english-ibn-ezra-second-commentary-peshat,ibn-ezra-second-commentary-midrash,english-ibn-ezra-second-commentary-midrash"/><label class="options-parshan-label" for="ibn-ezraCheck"><span class="mg-lang-he">אבן עזרא</span><span class="mg-lang-en">Ibn Ezra</span></label>
+<input type="checkbox" id="r-yosef-kimchiCheck" class="options-parshan-check r-yosef-kimchiCheck" data-parshan="r-yosef-kimchi"/><label class="options-parshan-label" for="r-yosef-kimchiCheck"><span class="mg-lang-he">ר״י קמחי</span><span class="mg-lang-en">R. Yosef Kimchi</span></label>
+<input type="checkbox" id="r-yosef-kimchi-long-commentaryCheck" class="options-parshan-check r-yosef-kimchi-long-commentaryCheck" data-parshan="r-yosef-kimchi-long-commentary"/><label class="options-parshan-label" for="r-yosef-kimchi-long-commentaryCheck"><span class="mg-lang-he">ר״י קמחי הפירוש הארוך</span><span class="mg-lang-en">R. Yosef Kimchi Long Commentary</span></label>
+<input type="checkbox" id="r-yosef-kimchi-short-commentaryCheck" class="options-parshan-check r-yosef-kimchi-short-commentaryCheck" data-parshan="r-yosef-kimchi-short-commentary"/><label class="options-parshan-label" for="r-yosef-kimchi-short-commentaryCheck"><span class="mg-lang-he">ר״י קמחי הפירוש הקצר</span><span class="mg-lang-en">R. Yosef Kimchi Short Commentary</span></label>
+<input type="checkbox" id="attributed-to-r-yosef-karaCheck" class="options-parshan-check attributed-to-r-yosef-karaCheck nakh" data-parshan="attributed-to-r-yosef-kara"/><label class="options-parshan-label" for="attributed-to-r-yosef-karaCheck"><span class="mg-lang-he">מיוחס לר״י קרא</span><span class="mg-lang-en">Attributed to R. Yosef Kara</span></label>
+<input type="checkbox" id="rambam-likkutCheck" class="options-parshan-check rambam-likkutCheck torah" data-parshan="rambam-likkut"/><label class="options-parshan-label" for="rambam-likkutCheck"><span class="mg-lang-he">ליקוט מכתבי הרמב״ם</span><span class="mg-lang-en">Rambam Likkut</span></label>
+<input type="checkbox" id="r-yosef-bekhor-shorCheck" class="options-parshan-check r-yosef-bekhor-shorCheck english-r-yosef-bekhor-shorCheck" data-parshan="r-yosef-bekhor-shor,english-r-yosef-bekhor-shor"/><label class="options-parshan-label" for="r-yosef-bekhor-shorCheck"><span class="mg-lang-he">ר״י בכור שור</span><span class="mg-lang-en">R. Yosef Bekhor Shor</span></label>
+<input type="checkbox" id="r-eliezer-of-beaugencyCheck" class="options-parshan-check r-eliezer-of-beaugencyCheck english-r-eliezer-of-beaugencyCheck nakh" data-parshan="r-eliezer-of-beaugency,english-r-eliezer-of-beaugency"/><label class="options-parshan-label" for="r-eliezer-of-beaugencyCheck"><span class="mg-lang-he">ר״א מבלגנצי</span><span class="mg-lang-en">R. Eliezer of Beaugency</span></label>
+<input type="checkbox" id="anonymous-northern-french-commentaryCheck" class="options-parshan-check pseudo-rashiCheck pseudo-rashi-peshat-commentaryCheck anonymous-northern-french-commentaryCheck anonymous-northern-french-commentary-2Check" data-parshan="pseudo-rashi,pseudo-rashi-peshat-commentary,anonymous-northern-french-commentary,anonymous-northern-french-commentary-2"/><label class="options-parshan-label" for="anonymous-northern-french-commentaryCheck"><span class="mg-lang-he">פירוש מחכמי צרפת</span><span class="mg-lang-en">Anonymous Northern French Commentary</span></label>
+<input type="checkbox" id="collected-northern-french-commentaryCheck" class="options-parshan-check collected-northern-french-commentaryCheck" data-parshan="collected-northern-french-commentary"/><label class="options-parshan-label" for="collected-northern-french-commentaryCheck"><span class="mg-lang-he">ליקוט מחכמי צרפת</span><span class="mg-lang-en">Collected Northern French Commentary</span></label>
+<input type="checkbox" id="r-moshe-kimchiCheck" class="options-parshan-check r-moshe-kimchi-lexical-commentaryCheck r-moshe-kimchiCheck nakh" data-parshan="r-moshe-kimchi-lexical-commentary,r-moshe-kimchi"/><label class="options-parshan-label" for="r-moshe-kimchiCheck"><span class="mg-lang-he">ר״מ קמחי</span><span class="mg-lang-en">R. Moshe Kimchi</span></label>
+<input type="checkbox" id="r-yehuda-hechasidCheck" class="options-parshan-check r-yehuda-hechasidCheck" data-parshan="r-yehuda-hechasid"/><label class="options-parshan-label" for="r-yehuda-hechasidCheck"><span class="mg-lang-he">ר׳ יהודה החסיד</span><span class="mg-lang-en">R. Yehuda HeChasid</span></label>
+<input type="checkbox" id="radakCheck" class="options-parshan-check radakCheck english-radakCheck radak-esoteric-commentaryCheck" data-parshan="radak,english-radak,radak-esoteric-commentary"/><label class="options-parshan-label" for="radakCheck"><span class="mg-lang-he">רד״ק</span><span class="mg-lang-en">Radak</span></label>
+<input type="checkbox" id="r-elazar-harokeachCheck" class="options-parshan-check r-elazar-harokeachCheck" data-parshan="r-elazar-harokeach"/><label class="options-parshan-label" for="r-elazar-harokeachCheck"><span class="mg-lang-he">ר׳ אלעזר הרוקח</span><span class="mg-lang-en">R. Elazar HaRokeach</span></label>
+<input type="checkbox" id="ridCheck" class="options-parshan-check ridCheck" data-parshan="rid"/><label class="options-parshan-label" for="ridCheck"><span class="mg-lang-he">רי״ד</span><span class="mg-lang-en">Rid</span></label>
+<input type="checkbox" id="r-yonahCheck" class="options-parshan-check r-yonahCheck nakh" data-parshan="r-yonah"/><label class="options-parshan-label" for="r-yonahCheck"><span class="mg-lang-he">ר׳ יונה</span><span class="mg-lang-en">R. Yonah</span></label>
+<input type="checkbox" id="r-avraham-b-harambamCheck" class="options-parshan-check r-avraham-b-harambamCheck torah" data-parshan="r-avraham-b-harambam"/><label class="options-parshan-label" for="r-avraham-b-harambamCheck"><span class="mg-lang-he">ר׳ אברהם בן הרמב״ם</span><span class="mg-lang-en">R. Avraham b. HaRambam</span></label>
+<input type="checkbox" id="chizkuniCheck" class="options-parshan-check chizkuniCheck english-chizkuniCheck torah" data-parshan="chizkuni,english-chizkuni"/><label class="options-parshan-label" for="chizkuniCheck"><span class="mg-lang-he">חזקוני</span><span class="mg-lang-en">Chizkuni</span></label>
+<input type="checkbox" id="r-berekhyah-hanakdanCheck" class="options-parshan-check r-berekhyah-hanakdanCheck english-r-berekhyah-hanakdanCheck nakh" data-parshan="r-berekhyah-hanakdan,english-r-berekhyah-hanakdan"/><label class="options-parshan-label" for="r-berekhyah-hanakdanCheck"><span class="mg-lang-he">ר׳ ברכיה הנקדן</span><span class="mg-lang-en">R. Berekhyah HaNakdan</span></label>
+<input type="checkbox" id="paneach-razaCheck" class="options-parshan-check paneach-razaCheck paneach-raza-second-commentaryCheck torah" data-parshan="paneach-raza,paneach-raza-second-commentary"/><label class="options-parshan-label" for="paneach-razaCheck"><span class="mg-lang-he">פענח רזא</span><span class="mg-lang-en">Paneach Raza</span></label>
+<input type="checkbox" id="kitzur-paneach-razaCheck" class="options-parshan-check kitzur-paneach-razaCheck torah" data-parshan="kitzur-paneach-raza"/><label class="options-parshan-label" for="kitzur-paneach-razaCheck"><span class="mg-lang-he">קיצור פענח רזא</span><span class="mg-lang-en">Kitzur Paneach Raza</span></label>
+<input type="checkbox" id="rambanCheck" class="options-parshan-check rambanCheck english-rambanCheck ramban-lexical-commentaryCheck" data-parshan="ramban,english-ramban,ramban-lexical-commentary"/><label class="options-parshan-label" for="rambanCheck"><span class="mg-lang-he">רמב״ן</span><span class="mg-lang-en">Ramban</span></label>
+<input type="checkbox" id="r-zerachyah-b-yitzchak-b-shealtielCheck" class="options-parshan-check r-zerachyah-b-yitzchak-b-shealtielCheck nakh" data-parshan="r-zerachyah-b-yitzchak-b-shealtiel"/><label class="options-parshan-label" for="r-zerachyah-b-yitzchak-b-shealtielCheck"><span class="mg-lang-he">ר׳ זרחיה בן יצחק בן שאלתיאל</span><span class="mg-lang-en">R. Zerachyah b. Yitzchak b. Shealtiel</span></label>
+<input type="checkbox" id="r-tanchum-hayerushalmiCheck" class="options-parshan-check r-tanchum-hayerushalmiCheck r-tanchum-hayerushalmi-second-commentaryCheck nakh" data-parshan="r-tanchum-hayerushalmi,r-tanchum-hayerushalmi-second-commentary"/><label class="options-parshan-label" for="r-tanchum-hayerushalmiCheck"><span class="mg-lang-he">ר׳ תנחום הירושלמי</span><span class="mg-lang-en">R. Tanchum HaYerushalmi</span></label>
+<input type="checkbox" id="meiriCheck" class="options-parshan-check meiriCheck" data-parshan="meiri"/><label class="options-parshan-label" for="meiriCheck"><span class="mg-lang-he">מאירי</span><span class="mg-lang-en">Meiri</span></label>
+<input type="checkbox" id="r-bachyaCheck" class="options-parshan-check r-bachyaCheck english-r-bachyaCheck torah" data-parshan="r-bachya,english-r-bachya"/><label class="options-parshan-label" for="r-bachyaCheck"><span class="mg-lang-he">ר׳ בחיי</span><span class="mg-lang-en">R. Bachya</span></label>
+<input type="checkbox" id="r-yosef-nachmiasCheck" class="options-parshan-check r-yosef-nachmiasCheck nakh" data-parshan="r-yosef-nachmias"/><label class="options-parshan-label" for="r-yosef-nachmiasCheck"><span class="mg-lang-he">ר׳ יוסף נחמיאש</span><span class="mg-lang-en">R. Yosef Nachmias</span></label>
+<input type="checkbox" id="minchat-yehudaCheck" class="options-parshan-check minchat-yehudaCheck torah" data-parshan="minchat-yehuda"/><label class="options-parshan-label" for="minchat-yehudaCheck"><span class="mg-lang-he">מנחת יהודה</span><span class="mg-lang-en">Minchat Yehuda</span></label>
+<input type="checkbox" id="hadar-zekeinimCheck" class="options-parshan-check hadar-zekeinimCheck english-hadar-zekeinimCheck torah" data-parshan="hadar-zekeinim,english-hadar-zekeinim"/><label class="options-parshan-label" for="hadar-zekeinimCheck"><span class="mg-lang-he">הדר זקנים</span><span class="mg-lang-en">Hadar Zekeinim</span></label>
+<input type="checkbox" id="daat-zekeinimCheck" class="options-parshan-check daat-zekeinimCheck english-daat-zekeinimCheck torah" data-parshan="daat-zekeinim,english-daat-zekeinim"/><label class="options-parshan-label" for="daat-zekeinimCheck"><span class="mg-lang-he">דעת זקנים</span><span class="mg-lang-en">Daat Zekeinim</span></label>
+<input type="checkbox" id="attributed-to-roshCheck" class="options-parshan-check attributed-to-roshCheck torah" data-parshan="attributed-to-rosh"/><label class="options-parshan-label" for="attributed-to-roshCheck"><span class="mg-lang-he">מיוחס לרא״ש</span><span class="mg-lang-en">Attributed to Rosh</span></label>
+<input type="checkbox" id="immanuel-haromiCheck" class="options-parshan-check immanuel-haromiCheck" data-parshan="immanuel-haromi"/><label class="options-parshan-label" for="immanuel-haromiCheck"><span class="mg-lang-he">עמנואל הרומי</span><span class="mg-lang-en">Immanuel HaRomi</span></label>
+<input type="checkbox" id="tur-long-commentaryCheck" class="options-parshan-check tur-long-commentaryCheck english-tur-long-commentaryCheck torah" data-parshan="tur-long-commentary,english-tur-long-commentary"/><label class="options-parshan-label" for="tur-long-commentaryCheck"><span class="mg-lang-he">טור הפירוש הארוך</span><span class="mg-lang-en">Tur Long Commentary</span></label>
+<input type="checkbox" id="tur-short-commentaryCheck" class="options-parshan-check tur-short-commentaryCheck torah" data-parshan="tur-short-commentary"/><label class="options-parshan-label" for="tur-short-commentaryCheck"><span class="mg-lang-he">טור הפירוש הקצר</span><span class="mg-lang-en">Tur Short Commentary</span></label>
+<input type="checkbox" id="moshav-zekeinimCheck" class="options-parshan-check moshav-zekeinimCheck torah" data-parshan="moshav-zekeinim"/><label class="options-parshan-label" for="moshav-zekeinimCheck"><span class="mg-lang-he">מושב זקנים</span><span class="mg-lang-en">Moshav Zekeinim</span></label>
+<input type="checkbox" id="r-binyamin-b-yehudaCheck" class="options-parshan-check r-binyamin-b-yehudaCheck nakh" data-parshan="r-binyamin-b-yehuda"/><label class="options-parshan-label" for="r-binyamin-b-yehudaCheck"><span class="mg-lang-he">ר׳ בנימין ב״ר יהודה</span><span class="mg-lang-en">R. Binyamin b. Yehuda</span></label>
+<input type="checkbox" id="r-yosef-ibn-kaspiCheck" class="options-parshan-check r-yosef-ibn-kaspiCheck r-yosef-ibn-kaspi-first-commentaryCheck r-yosef-ibn-kaspi-second-commentaryCheck" data-parshan="r-yosef-ibn-kaspi,r-yosef-ibn-kaspi-first-commentary,r-yosef-ibn-kaspi-second-commentary"/><label class="options-parshan-label" for="r-yosef-ibn-kaspiCheck"><span class="mg-lang-he">ר״י אבן כספי</span><span class="mg-lang-en">R. Yosef ibn Kaspi</span></label>
+<input type="checkbox" id="ralbagCheck" class="options-parshan-check ralbagCheck ralbag-beur-hamilotCheck ralbag-beur-haparashahCheck ralbag-toalotCheck" data-parshan="ralbag,ralbag-beur-hamilot,ralbag-beur-haparashah,ralbag-toalot"/><label class="options-parshan-label" for="ralbagCheck"><span class="mg-lang-he">רלב״ג</span><span class="mg-lang-en">Ralbag</span></label>
+<input type="checkbox" id="ranCheck" class="options-parshan-check ranCheck torah" data-parshan="ran"/><label class="options-parshan-label" for="ranCheck"><span class="mg-lang-he">ר״ן</span><span class="mg-lang-en">Ran</span></label>
+<input type="checkbox" id="r-david-b-r-yehoshua-hanagidCheck" class="options-parshan-check r-david-b-r-yehoshua-hanagidCheck" data-parshan="r-david-b-r-yehoshua-hanagid"/><label class="options-parshan-label" for="r-david-b-r-yehoshua-hanagidCheck"><span class="mg-lang-he">ר׳ דוד ב״ר יהושע הנגיד</span><span class="mg-lang-en">R. David b. R. Yehoshua HaNagid</span></label>
+<input type="checkbox" id="r-menachem-tziyoniCheck" class="options-parshan-check r-menachem-tziyoniCheck" data-parshan="r-menachem-tziyoni"/><label class="options-parshan-label" for="r-menachem-tziyoniCheck"><span class="mg-lang-he">ר׳ מנחם ציוני</span><span class="mg-lang-en">R. Menachem Tziyoni</span></label>
+<input type="checkbox" id="r-yosef-ibn-shushanCheck" class="options-parshan-check r-yosef-ibn-shushanCheck" data-parshan="r-yosef-ibn-shushan"/><label class="options-parshan-label" for="r-yosef-ibn-shushanCheck"><span class="mg-lang-he">ר׳ יוסף אבן שושן</span><span class="mg-lang-en">R. Yosef ibn Shushan</span></label>
+<input type="checkbox" id="r-avraham-b-shelomoCheck" class="options-parshan-check r-avraham-b-shelomoCheck nakh" data-parshan="r-avraham-b-shelomo"/><label class="options-parshan-label" for="r-avraham-b-shelomoCheck"><span class="mg-lang-he">ר׳ אברהם בר שלמה</span><span class="mg-lang-en">R. Avraham b. Shelomo</span></label>
+<input type="checkbox" id="akeidat-yitzchakCheck" class="options-parshan-check akeidat-yitzchakCheck english-akeidat-yitzchakCheck akeidat-yitzchak-peirushCheck english-akeidat-yitzchak-peirushCheck akeidat-yitzchak-derushCheck english-akeidat-yitzchak-derushCheck akeidat-yitzchak-mashalCheck" data-parshan="akeidat-yitzchak,english-akeidat-yitzchak,akeidat-yitzchak-peirush,english-akeidat-yitzchak-peirush,akeidat-yitzchak-derush,english-akeidat-yitzchak-derush,akeidat-yitzchak-mashal"/><label class="options-parshan-label" for="akeidat-yitzchakCheck"><span class="mg-lang-he">עקדת יצחק</span><span class="mg-lang-en">Akeidat Yitzchak</span></label>
+<input type="checkbox" id="r-eliyahu-mizrachiCheck" class="options-parshan-check r-eliyahu-mizrachiCheck torah" data-parshan="r-eliyahu-mizrachi"/><label class="options-parshan-label" for="r-eliyahu-mizrachiCheck"><span class="mg-lang-he">ר״א מזרחי</span><span class="mg-lang-en">R. Eliyahu Mizrachi</span></label>
+<input type="checkbox" id="abarbanelCheck" class="options-parshan-check abarbanelCheck" data-parshan="abarbanel"/><label class="options-parshan-label" for="abarbanelCheck"><span class="mg-lang-he">אברבנאל</span><span class="mg-lang-en">Abarbanel</span></label>
+<input type="checkbox" id="tzeror-hamorCheck" class="options-parshan-check tzeror-hamorCheck torah" data-parshan="tzeror-hamor"/><label class="options-parshan-label" for="tzeror-hamorCheck"><span class="mg-lang-he">צרור המור</span><span class="mg-lang-en">Tzeror HaMor</span></label>
+<input type="checkbox" id="r-meir-aramaCheck" class="options-parshan-check r-meir-aramaCheck nakh" data-parshan="r-meir-arama"/><label class="options-parshan-label" for="r-meir-aramaCheck"><span class="mg-lang-he">ר׳ מאיר עראמה</span><span class="mg-lang-en">R. Meir Arama</span></label>
+<input type="checkbox" id="sfornoCheck" class="options-parshan-check sfornoCheck english-sfornoCheck" data-parshan="sforno,english-sforno"/><label class="options-parshan-label" for="sfornoCheck"><span class="mg-lang-he">ר״ע ספורנו</span><span class="mg-lang-en">Sforno</span></label>
+<input type="checkbox" id="shiurei-sfornoCheck" class="options-parshan-check shiurei-sfornoCheck" data-parshan="shiurei-sforno"/><label class="options-parshan-label" for="shiurei-sfornoCheck"><span class="mg-lang-he">שיעורי ספורנו</span><span class="mg-lang-en">Shiurei Sforno</span></label>
+<input type="checkbox" id="r-yosef-ibn-yachyaCheck" class="options-parshan-check r-yosef-ibn-yachyaCheck nakh" data-parshan="r-yosef-ibn-yachya"/><label class="options-parshan-label" for="r-yosef-ibn-yachyaCheck"><span class="mg-lang-he">ר׳ יוסף אבן יחייא</span><span class="mg-lang-en">R. Yosef ibn Yachya</span></label>
+<input type="checkbox" id="toledot-aharonCheck" class="options-parshan-check toledot-aharonCheck" data-parshan="toledot-aharon"/><label class="options-parshan-label" for="toledot-aharonCheck"><span class="mg-lang-he">תולדות אהרן</span><span class="mg-lang-en">Toledot Aharon</span></label>
+<input type="checkbox" id="r-moshe-alshikhCheck" class="options-parshan-check r-moshe-alshikhCheck" data-parshan="r-moshe-alshikh"/><label class="options-parshan-label" for="r-moshe-alshikhCheck"><span class="mg-lang-he">ר׳ משה אלשיך</span><span class="mg-lang-en">R. Moshe Alshikh</span></label>
+<input type="checkbox" id="maasei-hashemCheck" class="options-parshan-check maasei-hashemCheck" data-parshan="maasei-hashem"/><label class="options-parshan-label" for="maasei-hashemCheck"><span class="mg-lang-he">מעשי ה'</span><span class="mg-lang-en">Ma'asei Hashem</span></label>
+<input type="checkbox" id="gur-aryehCheck" class="options-parshan-check gur-aryehCheck torah" data-parshan="gur-aryeh"/><label class="options-parshan-label" for="gur-aryehCheck"><span class="mg-lang-he">גור אריה</span><span class="mg-lang-en">Gur Aryeh</span></label>
+<input type="checkbox" id="maharalCheck" class="options-parshan-check maharalCheck" data-parshan="maharal"/><label class="options-parshan-label" for="maharalCheck"><span class="mg-lang-he">מהר״ל</span><span class="mg-lang-en">Maharal</span></label>
+<input type="checkbox" id="or-chadashCheck" class="options-parshan-check or-chadashCheck" data-parshan="or-chadash"/><label class="options-parshan-label" for="or-chadashCheck"><span class="mg-lang-he">אור חדש למהר״ל</span><span class="mg-lang-en">Or Chadash</span></label>
+<input type="checkbox" id="keli-yekarCheck" class="options-parshan-check keli-yekarCheck torah" data-parshan="keli-yekar"/><label class="options-parshan-label" for="keli-yekarCheck"><span class="mg-lang-he">כלי יקר</span><span class="mg-lang-en">Keli Yekar</span></label>
+<input type="checkbox" id="minchat-shaiCheck" class="options-parshan-check minchat-shaiCheck" data-parshan="minchat-shai"/><label class="options-parshan-label" for="minchat-shaiCheck"><span class="mg-lang-he">מנחת שי</span><span class="mg-lang-en">Minchat Shai</span></label>
+<input type="checkbox" id="siftei-chakhamimCheck" class="options-parshan-check siftei-chakhamimCheck english-siftei-chakhamimCheck torah" data-parshan="siftei-chakhamim,english-siftei-chakhamim"/><label class="options-parshan-label" for="siftei-chakhamimCheck"><span class="mg-lang-he">שפתי חכמים</span><span class="mg-lang-en">Siftei Chakhamim</span></label>
+<input type="checkbox" id="melekhet-machshevetCheck" class="options-parshan-check melekhet-machshevetCheck torah" data-parshan="melekhet-machshevet"/><label class="options-parshan-label" for="melekhet-machshevetCheck"><span class="mg-lang-he">מלאכת מחשבת</span><span class="mg-lang-en">Melekhet Machshevet</span></label>
+<input type="checkbox" id="metzudotCheck" class="options-parshan-check metzudotCheck metzudat-zionCheck metzudat-davidCheck nakh" data-parshan="metzudot,metzudat-zion,metzudat-david"/><label class="options-parshan-label" for="metzudotCheck"><span class="mg-lang-he">מצודות</span><span class="mg-lang-en">Metzudot</span></label>
+<input type="checkbox" id="or-hachayyimCheck" class="options-parshan-check or-hachayyimCheck english-or-hachayyimCheck torah" data-parshan="or-hachayyim,english-or-hachayyim"/><label class="options-parshan-label" for="or-hachayyimCheck"><span class="mg-lang-he">אור החיים</span><span class="mg-lang-en">Or HaChayyim</span></label>
+<input type="checkbox" id="vilna-gaon-graCheck" class="options-parshan-check vilna-gaon-graCheck" data-parshan="vilna-gaon-gra"/><label class="options-parshan-label" for="vilna-gaon-graCheck"><span class="mg-lang-he">אדרת אליהו לגר״א</span><span class="mg-lang-en">Vilna Gaon (GR"A)</span></label>
+<input type="checkbox" id="r-n-h-wesselyCheck" class="options-parshan-check r-n-h-wesselyCheck" data-parshan="r-n-h-wessely"/><label class="options-parshan-label" for="r-n-h-wesselyCheck"><span class="mg-lang-he">ר׳ נ״ה וויזל</span><span class="mg-lang-en">R. N.H. Wessely</span></label>
+<input type="checkbox" id="harekhasim-levikahCheck" class="options-parshan-check harekhasim-levikahCheck" data-parshan="harekhasim-levikah"/><label class="options-parshan-label" for="harekhasim-levikahCheck"><span class="mg-lang-he">הרכסים לבקעה</span><span class="mg-lang-en">HaRekhasim Levik'ah</span></label>
+<input type="checkbox" id="hakoremCheck" class="options-parshan-check hakoremCheck" data-parshan="hakorem"/><label class="options-parshan-label" for="hakoremCheck"><span class="mg-lang-he">הכורם</span><span class="mg-lang-en">HaKorem</span></label>
+<input type="checkbox" id="hameamerCheck" class="options-parshan-check hameamerCheck" data-parshan="hameamer"/><label class="options-parshan-label" for="hameamerCheck"><span class="mg-lang-he">המעמר</span><span class="mg-lang-en">HaMeamer</span></label>
+<input type="checkbox" id="r-avraham-b-hagraCheck" class="options-parshan-check r-avraham-b-hagraCheck" data-parshan="r-avraham-b-hagra"/><label class="options-parshan-label" for="r-avraham-b-hagraCheck"><span class="mg-lang-he">ר׳ אברהם בן הגר״א</span><span class="mg-lang-en">R. Avraham b. HaGRA</span></label>
+<input type="checkbox" id="r-y-s-reggioCheck" class="options-parshan-check r-y-s-reggioCheck" data-parshan="r-y-s-reggio"/><label class="options-parshan-label" for="r-y-s-reggioCheck"><span class="mg-lang-he">ר׳ י״ש ריגייו</span><span class="mg-lang-en">R. Y.S. Reggio</span></label>
+<input type="checkbox" id="haketav-vehakabbalahCheck" class="options-parshan-check haketav-vehakabbalahCheck torah" data-parshan="haketav-vehakabbalah"/><label class="options-parshan-label" for="haketav-vehakabbalahCheck"><span class="mg-lang-he">הכתב והקבלה</span><span class="mg-lang-en">HaKetav VeHaKabbalah</span></label>
+<input type="checkbox" id="shadalCheck" class="options-parshan-check shadalCheck english-shadalCheck" data-parshan="shadal,english-shadal"/><label class="options-parshan-label" for="shadalCheck"><span class="mg-lang-he">שד״ל</span><span class="mg-lang-en">Shadal</span></label>
+<input type="checkbox" id="shadal-translationCheck" class="options-parshan-check shadal-translationCheck english-shadal-translationCheck" data-parshan="shadal-translation,english-shadal-translation"/><label class="options-parshan-label" for="shadal-translationCheck"><span class="mg-lang-he">שד״ל תרגום</span><span class="mg-lang-en">Shadal Translation</span></label>
+<input type="checkbox" id="ahavat-yonatanCheck" class="options-parshan-check ahavat-yonatanCheck nakh" data-parshan="ahavat-yonatan"/><label class="options-parshan-label" for="ahavat-yonatanCheck"><span class="mg-lang-he">אהבת יונתן</span><span class="mg-lang-en">Ahavat Yonatan</span></label>
+<input type="checkbox" id="r-s-r-hirschCheck" class="options-parshan-check r-s-r-hirschCheck torah" data-parshan="r-s-r-hirsch"/><label class="options-parshan-label" for="r-s-r-hirschCheck"><span class="mg-lang-he">רש״ר הירש</span><span class="mg-lang-en">R. S.R. Hirsch</span></label>
+<input type="checkbox" id="malbimCheck" class="options-parshan-check malbimCheck english-malbimCheck malbim-torah-ohrCheck english-malbim-torah-ohrCheck malbim-beur-hamilotCheck malbim-beur-hainyanCheck english-malbim-beur-hainyanCheck malbim-rimzei-hamishkanCheck added-to-malbimCheck added-to-malbim-torah-ohrCheck" data-parshan="malbim,english-malbim,malbim-torah-ohr,english-malbim-torah-ohr,malbim-beur-hamilot,malbim-beur-hainyan,english-malbim-beur-hainyan,malbim-rimzei-hamishkan,added-to-malbim,added-to-malbim-torah-ohr"/><label class="options-parshan-label" for="malbimCheck"><span class="mg-lang-he">מלבי״ם</span><span class="mg-lang-en">Malbim</span></label>
+<input type="checkbox" id="netzivCheck" class="options-parshan-check netzivCheck english-netzivCheck" data-parshan="netziv,english-netziv"/><label class="options-parshan-label" for="netzivCheck"><span class="mg-lang-he">נצי״ב</span><span class="mg-lang-en">Netziv</span></label>
+<input type="checkbox" id="hoil-mosheCheck" class="options-parshan-check hoil-mosheCheck english-hoil-mosheCheck" data-parshan="hoil-moshe,english-hoil-moshe"/><label class="options-parshan-label" for="hoil-mosheCheck"><span class="mg-lang-he">הואיל משה</span><span class="mg-lang-en">Hoil Moshe</span></label>
+<input type="checkbox" id="em-lamikraCheck" class="options-parshan-check em-lamikraCheck" data-parshan="em-lamikra"/><label class="options-parshan-label" for="em-lamikraCheck"><span class="mg-lang-he">אם למקרא</span><span class="mg-lang-en">Em LaMikra</span></label>
+<input type="checkbox" id="r-david-zvi-hoffmannCheck" class="options-parshan-check r-david-zvi-hoffmannCheck english-r-david-zvi-hoffmannCheck torah" data-parshan="r-david-zvi-hoffmann,english-r-david-zvi-hoffmann"/><label class="options-parshan-label" for="r-david-zvi-hoffmannCheck"><span class="mg-lang-he">רד״צ הופמן</span><span class="mg-lang-en">R. David Zvi Hoffmann</span></label>
+<input type="checkbox" id="meshekh-chokhmahCheck" class="options-parshan-check meshekh-chokhmahCheck" data-parshan="meshekh-chokhmah"/><label class="options-parshan-label" for="meshekh-chokhmahCheck"><span class="mg-lang-he">משך חכמה</span><span class="mg-lang-en">Meshekh Chokhmah</span></label>
+<input type="checkbox" id="torah-temimahCheck" class="options-parshan-check torah-temimahCheck torah-temimah-r-shemuel-navonCheck" data-parshan="torah-temimah,torah-temimah-r-shemuel-navon"/><label class="options-parshan-label" for="torah-temimahCheck"><span class="mg-lang-he">תורה תמימה</span><span class="mg-lang-en">Torah Temimah</span></label>
+<input type="checkbox" id="chumash-mesoras-haravCheck" class="options-parshan-check chumash-mesoras-haravCheck" data-parshan="chumash-mesoras-harav"/><label class="options-parshan-label" for="chumash-mesoras-haravCheck"><span class="mg-lang-he">חומש מסורת הרב</span><span class="mg-lang-en">Chumash Mesoras HaRav</span></label>
+<input type="checkbox" id="shiurei-harav-elhanan-sametCheck" class="options-parshan-check shiurei-harav-elhanan-sametCheck" data-parshan="shiurei-harav-elhanan-samet"/><label class="options-parshan-label" for="shiurei-harav-elhanan-sametCheck"><span class="mg-lang-he">שיעורי הרב אלחנן סמט</span><span class="mg-lang-en">Shiurei HaRav Elhanan Samet</span></label>
+<input type="checkbox" id="mikraot-sheluvotCheck" class="options-parshan-check mikraot-sheluvotCheck" data-parshan="mikraot-sheluvot"/><label class="options-parshan-label" for="mikraot-sheluvotCheck"><span class="mg-lang-he">מקראות שלובות</span><span class="mg-lang-en">Mikraot Sheluvot</span></label>
+<input type="checkbox" id="peshat-veomek-bamikraCheck" class="options-parshan-check peshat-veomek-bamikraCheck" data-parshan="peshat-veomek-bamikra"/><label class="options-parshan-label" for="peshat-veomek-bamikraCheck"><span class="mg-lang-he">פשט ועומק במקרא</span><span class="mg-lang-en">Peshat VeOmek BaMikra</span></label>
+<input type="checkbox" id="selected-masoretic-notesCheck" class="options-parshan-check selected-masoretic-notesCheck english-selected-masoretic-notesCheck torah" data-parshan="selected-masoretic-notes,english-selected-masoretic-notes"/><label class="options-parshan-label" for="selected-masoretic-notesCheck"><span class="mg-lang-he">ליקוט הערות מסורה</span><span class="mg-lang-en">Selected Masoretic Notes</span></label>
+	</div>
+	<div class="mg-check-buttons">
+		<input type="button" id="checkAllParshanim" data-btn-value-he="בחר הכל" data-btn-value-en="Check all"/>
+		<input type="button" id="uncheckAllParshanim" data-btn-value-he="הסר הכל" data-btn-value-en="Uncheck all"/>
+	</div>
+	<div class="options-heading"><span class="mg-lang-he">הגדרות כלליות</span><span class="mg-lang-en">General Settings</span></div>
+	<div class="mg-check-buttons">
+		<input type="checkbox" data-parshan="ParshanimUnScroll" class="options-parshan-check" id="ParshanimUnScrollCheck"/><label class="options-parshan-label" for="ParshanimUnScrollCheck"><span class="mg-lang-he">הרחב הכל</span><span class="mg-lang-en">Expand all</span></label>
+		<input type="checkbox" data-parshan="ParshanimPhoneDisplayAllCheck" class="options-parshan-check" id="ParshanimPhoneDisplayAllCheck"/><label class="options-parshan-label" for="ParshanimPhoneDisplayAllCheck"><span class="mg-lang-he">הצג הכל</span><span class="mg-lang-en">Show all</span></label>
+		<input type="checkbox" data-parshan="showNikkud" class="options-parshan-check" id="showNikkudCheck"/><label class="options-parshan-label" for="showNikkudCheck"><span class="mg-lang-he">ניקוד</span><span class="mg-lang-en">Nikkud</span></label>
+		<input type="checkbox" data-parshan="showTeamim" class="options-parshan-check" id="showTeamimCheck"/><label class="options-parshan-label" for="showTeamimCheck"><span class="mg-lang-he">טעמים</span><span class="mg-lang-en">Te'amim</span></label>
+		<input type="checkbox" data-parshan="YudYud" class="options-parshan-check" id="YudYudCheck"/><label class="options-parshan-label" for="YudYudCheck"><span class="mg-lang-he">כינוי לשמות ה׳ בפסוקים</span><span class="mg-lang-en">Hyphenated names of Hashem in verses</span></label>
+		<input type="checkbox" data-parshan="RashiFont" class="options-parshan-check" id="RashiFontCheck"/><label class="options-parshan-label" for="RashiFontCheck"><span class="mg-lang-he">גופן רש״י</span><span class="mg-lang-en">Rashi font</span></label>
+				<input type="checkbox" data-parshan="translationsMenu" class="options-parshan-check" id="translationsMenuCheck"/><label class="options-parshan-label" for="translationsMenuCheck" id="translationsMenuCheckLabel"><span class="mg-lang-he">הסתר שפות אלו</span><span class="mg-lang-en">Hide these languages</span></label>
+		<input type="checkbox" data-parshan="translations" class="options-parshan-check" id="translationsCheck"/><label class="options-parshan-label" for="translationsCheck" id="translationsCheckLabel"><span class="mg-lang-he">בחר שפות לתרגומים</span><span class="mg-lang-en">Choose translation languages</span></label>
+		<input type="checkbox" data-parshan="SideBySideTranslations" class="options-parshan-check" id="SideBySideTranslationsCheck"/><label class="options-parshan-label" for="SideBySideTranslationsCheck"><span class="mg-lang-he">תרגומים צד בצד</span><span class="mg-lang-en">Side by side translations</span></label>
+		<input type="checkbox" data-parshan="ContextMenu" class="options-parshan-check" id="ContextMenuCheck"/><label class="options-parshan-label" for="ContextMenuCheck"><span class="mg-lang-he">תפריט הקשר</span><span class="mg-lang-en">Context Menu</span></label>
+		<input type="checkbox" data-parshan="Dictionary" class="options-parshan-check" id="DictionaryCheck"/><label class="options-parshan-label" for="DictionaryCheck"><span class="mg-lang-he">מילון בלחיצה אחת</span><span class="mg-lang-en">One-Click Dictionary</span></label>
+		<input type="checkbox" data-parshan="DarkMode" class="options-parshan-check" id="DarkModeCheck"/><label class="options-parshan-label" for="DarkModeCheck"><span class="mg-lang-he">מצב כהה</span><span class="mg-lang-en">Dark Mode</span></label>
+		<input type="checkbox" data-parshan="InfiniteScroll" class="options-parshan-check" id="InfiniteScrollCheck"/><label class="options-parshan-label" for="InfiniteScrollCheck"><span class="mg-lang-he">גלילה מתמשכת</span><span class="mg-lang-en">Infinite Scroll</span></label>
+	</div>
+	<div class="options-heading options-heading-notes"><span class="mg-lang-he">הגדרות להערות</span><span class="mg-lang-en">Notes Settings</span></div>
+	<div class="options-layout-more options-layout-checkboxes">
+		<input type="checkbox" data-parshan="MainNotes" class="options-parshan-check" id="MainNotesCheck"/><label class="options-parshan-label" for="MainNotesCheck"><span class="mg-lang-he">הצג בשולי הפסוקים</span><span class="mg-lang-en">Display below the verses</span></label>
+		<input type="checkbox" data-parshan="Apparatus" class="options-parshan-check" id="ApparatusCheck"/><label class="options-parshan-label" for="ApparatusCheck"><span class="mg-lang-he">שינויי נוסח</span><span class="mg-lang-en">Textual notes</span></label>
+		<input type="checkbox" data-parshan="Sources" class="options-parshan-check" id="SourcesCheck"/><label class="options-parshan-label" for="SourcesCheck"><span class="mg-lang-he">מקורות וביאורים</span><span class="mg-lang-en">Content notes</span></label>
+		<input type="checkbox" data-parshan="Notes" class="options-parshan-check" id="NotesCheck"/><label class="options-parshan-label" for="NotesCheck"><span class="mg-lang-he">הצג בשולי הפרשנים</span><span class="mg-lang-en">Display below the commentators</span></label>
+	</div>
+	<div class="mg-check-buttons">
+		<input type="button" id="checkAllNotes" data-btn-value-he="בחר הכל" data-btn-value-en="Check all"/>
+		<input type="button" id="uncheckAllNotes" data-btn-value-he="הסר הכל" data-btn-value-en="Uncheck all"/>
+	</div>
+  </div>
+	<hr>
+	<input type="button" id="checkDefaultLayout" data-btn-value-he="שחזר ברירות מחדל" data-btn-value-en="Restore defaults"/>
+	<input type="button" class="cancel" data-btn-value-he="ביטול" data-btn-value-en="Cancel"/>
+	<input type="button" class="ok" data-btn-value-he="אישור" data-btn-value-en="Close"/>
+</div></div>
+<div class="scroll-container" tabindex="-1">
+	<div class="firefox-pagescroll-protector" style="right: 0px;"></div>
+	<div class="firefox-pagescroll-protector" style="left: 0px;"></div>
+	<div class="container">
+	<div class=notification-message><div>Loading text...</div></div>	</div>
+	<div id="gilayon-editor" class="gilayon-editor" dir='ltr'>
+		<div class='gilayon-heading' dir='rtl'>
+			<h2 class='gilayon-title'>כותרת הגיליון</h2>
+			<span class='gilayon-close' title='Close | סגירה'></span>
+		</div>
+		<div class='gilayon-edit-content'></div>
+	</div>
+	<div id="gilayon-display" class="gilayon-display" dir='ltr'>
+		<div class='gilayon-heading' dir='rtl'>
+			<h2 class='gilayon-title'>כותרת הגיליון</h2>
+			<span class='gilayon-close' title='Close | סגירה'></span>
+			<span class='gilayon-edit' title='Edit | עריכה'></span>
+			<span class='gilayon-delete' title='Delete | מחיקה'></span>
+		</div>
+		<div class='gilayon-display-content'></div>
+	</div>
+</div>
+<nav class="sidebar rtl"></nav>
+<nav class="sidebar-handle rtl"></nav>
+<div id="footnote-popup" class="popup popover top">
+	<div class="popover-inner">
+		<a class="close">×</a>
+		<div class="popover-content">
+			<aside></aside>
+		</div>
+	</div>
+	<div class="arrow"></div>
+</div>
+<div id="tooltip-popup" class="tooltip top">
+	<div class="tooltip-inner">
+		<aside></aside>
+	</div>
+</div>
+<div id="selection-menu" class="popup popover bottom bottom-or-top">
+	<div class="arrow"></div>
+	<a class="close">×</a>
+	<div class="popover-content dropdown">
+		<aside><ul>
+			<li id="keyword-from-selection"><a href="#"><span class="mg-lang-he">סמן כל המופעים</span><span class="mg-lang-en">Highlight instances</span></a></li>
+			<li id="lexical-from-selection"><a href="/MikraotGedolot/Concordance" data-lexicon="selection"><span class="mg-lang-he">קונקורדנציה</span><span class="mg-lang-en">Concordance</span></a></li>
+			<li id="dictionary-from-selection"><a href="#"><span class="mg-lang-he">מילון</span><span class="mg-lang-en">Dictionary</span></a></li>
+			<li><a href="/MikraotGedolot/Search" target="_blank"><span class="mg-lang-he">חיפוש</span><span class="mg-lang-en">Search</span></a></li>
+			<li id="copy-for-normal"><a href="#"><span class="mg-lang-he">העתק</span><span class="mg-lang-en">Copy</span></a></li>
+						<li id="copy-as-text"><a href="#"><span class="mg-lang-he">העתק ל־Word</span><span class="mg-lang-en">Copy to Word</span></a></li>
+			<li id="copy-with-title"><a href="#"><span class="mg-lang-he">העתק עם כותרת</span><span class="mg-lang-en">Copy with Title</span></a></li>
+			<li id="selection-highlight"><a href="#"><span class="mg-lang-he">צבע</span><span class="mg-lang-en">Color</span></a></li>
+			<li id="selection-gilyonot"><a href="#"><span class="mg-lang-he">הוספת הערה אישית</span><span class="mg-lang-en">Add Personal Note</span></a></li>
+			<li id="show-comment"><a href="#"><span class="mg-lang-he">שלחו תיקון</span><span class="mg-lang-en">Send correction</span></a></li>
+			<li id="selection-compare"><a href="#"><span class="mg-lang-he">מעבדת השוואות</span><span class="mg-lang-en">Compare Lab</span></a></li>
+		</ul></aside>
+	</div>
+</div>
+<div id="confirm-popup" class="aht-overlay">
+	<a class="close" title='Close'>×</a>
+	<div class="aht-overlay-title"></div>
+	<div class="inner mg-lang-en" tabindex=-1>
+		<div>
+			<h3>Are you sure you want to delete this?</h3>
+			<div>
+				<button class='btn confirm-popup-btn btn-danger confirm-popup-btn1'>Delete</button>
+				<button class='btn confirm-popup-btn btn-secondary confirm-popup-btn2'>Cancel</button>
+			</div>
+		</div>
+	</div>
+	<div class="inner mg-lang-he" tabindex=-1>
+		<div>
+			<h3>האם אתם בטוחים שאתם רוצים למחוק את זה?</h3>
+			<div>
+				<button class='btn confirm-popup-btn btn-danger confirm-popup-btn1'>מחיקה</button>
+				<button class='btn confirm-popup-btn btn-secondary confirm-popup-btn2'>ביטול</button>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="notLoggedIn-popup" class="aht-overlay not-login">
+	<a class="close" title='Close'>×</a>
+	<div class="aht-overlay-title"></div>
+	<div class="inner mg-lang-en" tabindex=-1>
+		<div>
+		<h3>Please Login</h3>
+		<p>One must be logged in to use this feature.</p>
+		<p>If you have an ALHATORAH account, please <a href='//users.alhatorah.org/login' class='userMenuLoginLink'>login</a>.</p>
+		<p>If you do not yet have an ALHATORAH account, please <a href='//users.alhatorah.org/register' target='_blank'>register</a>.</p>
+		</div>
+	</div>
+	<div class="inner mg-lang-he" tabindex=-1>
+		<div>
+		<h3>נא להתחבר לחשבונכם</h3>
+		<p>עבור תכונה זו, צריכים להיות מחוברים לחשבון משתמש.</span></p>
+		<p>אם יש לכם חשבון באתר על־התורה, אנא <a href='//users.alhatorah.org/login' class='userMenuLoginLink'>היכנסו לחשבונכם</a>.</p>
+		<p>אם עדיין אין לכם חשבון באתר על־התורה, אנא <a href='//users.alhatorah.org/register' target='_blank'>הירשמו</a>.</p>
+		</div>
+	</div>
+</div>
+<div id="login-form" class="aht-overlay not-login">
+	<a class="close" title='Close'>×</a>
+	<div class="aht-overlay-title"></div>
+	<div class="inner" tabindex=-1>
+		<form>
+			<h3><span class='mg-lang-en'>Login!</span><span class='mg-lang-he'>כניסה לחשבון</span></h3>
+			<div><span class='mg-lang-en'>If you already have an account:</span><span class='mg-lang-he'>אם יש ברשותכם חשבון:</span></div>
+			<input class="form-control" data-placeholder-en='Your email address' data-placeholder-he='כתובת הדוא״ל שלכם' autocomplete='email' required id="loginEmail" type="email"/>
+			<div class="login-form-fail hide" id="loginFormEmailFail"><span class='mg-lang-en'>Login failed. Please ensure your email is correct.</span><span class='mg-lang-he'>הכניסה נכשלה. אנא ודאו שהדוא״ל שלכם נכון.</span></div>
+			<input class="form-control" data-placeholder-en='Your password' data-placeholder-he='הסיסמה שלכם' autocomplete='password' required id="loginPassword" type="password"/>
+			<div class="login-form-fail hide" id="loginFormPasswordFail"><span class='mg-lang-en'>Login failed. Please ensure your password is correct.</span><span class='mg-lang-he'>הכניסה נכשלה. אנא ודאו שהסיסמה שלכם נכונה.</span></div>
+			<div class="login-form-fail hide" id="loginFormMatchFail"><span class='mg-lang-en'>Login failed. Please ensure your password and email are correct.</span><span class='mg-lang-he'>הכניסה נכשלה. אנא ודאו שהסיסמה והדוא״ל שלכם נכונים.</span></div>
+			<div class="login-form-passwordReset"><a href='//users.alhatorah.org/passwordReset' target='_blank'><span class='mg-lang-en'>Forgot your password?</span><span class='mg-lang-he'>שכחתם את הסיסמה?</span></a></div>
+			<div class="login-form-fail hide" id="loginFormConfirmFail"><span class='mg-lang-en'>Login failed. Please <a href='//users.alhatorah.org/confirmEmail' target='_blank'>confirm your email address</a>.</span><span class='mg-lang-he'>הכניסה נכשלה. אנא <a href='//users.alhatorah.org/confirmEmail' target='_blank'>אשרו את כתובת הדוא״ל שלכם</a>.</span></div>
+			<div class="login-form-fail hide" id="loginFormFail"><span class='mg-lang-en'>Login failed.</span><span class='mg-lang-he'>הכניסה נכשלה.</span></div>
+			<button id="loginBtn" class="btn" type="submit"><span class='mg-lang-en'>Login!</span><span class='mg-lang-he'>כניסה לחשבון</span></button>
+			<div><a href='//users.alhatorah.org/register' target='_blank'><span class='mg-lang-en'>Don't have an account? Register here!</span><span class='mg-lang-he'>אין לכם חשבון? הרשמו כאן!</span></a></div>
+		</form>
+	</div>
+</div>
+<div id="comment-form" class="aht-overlay">
+	<a class="close">×</a>
+	<div class="aht-overlay-title"><span class="mg-lang-he">שלח תיקון/הערה</span><span class="mg-lang-en">Send Correction/Comment</span></div>
+	<div class="inner" tabindex=-1>
+		<form>
+			<input name="url" type="hidden">
+			<input name="ref" type="hidden">
+			<label id="comment-form-description"><span class="mg-lang-he">טקסט</span><span class="mg-lang-en">Text</span><textarea name="selected" readonly></textarea></label>
+			<div class="comment-personal">
+				<label><span class="mg-lang-he">שם</span><span class="mg-lang-en">Name</span>: <input name="name" type="text" autocomplete="name"> <span class="mg-lang-he narrow">(רצוי)</span><span class="mg-lang-he wide">(רצוי כדי שנוכל לחזור אליכם)</span><span class="mg-lang-en narrow">(preferred)</span><span class="mg-lang-en wide">(preferred, to enable our reply)</span></label>
+				<label><span class="mg-lang-he">דוא״ל</span><span class="mg-lang-en">E-mail</span>: <input name="email" type="email" autocomplete="email" dir="ltr"> <span class="mg-lang-he narrow">(רצוי)</span><span class="mg-lang-he wide">(רצוי כדי שנוכל לחזור אליכם)</span><span class="mg-lang-en narrow">(preferred)</span><span class="mg-lang-en wide">(preferred, to enable our reply)</span></label>
+			</div>
+			<label><span class="mg-lang-he">הערות</span><span class="mg-lang-en">Comments</span>: <textarea name="comment"></textarea></label>
+			<div class="response"></div>
+			<div class="comment-buttons">
+				<button type="submit"><span class="mg-lang-he before">שלח</span><span class="mg-lang-en before">Send</span><span class="mg-lang-he after">סגור</span><span class="mg-lang-en after">Close</span></button>
+				<button type="button" class="close-comment before"><span class="mg-lang-he before">בטל</span><span class="mg-lang-en before">Cancel</span></button>
+			</div>
+		</form>
+	</div>
+</div>
+<div id="fullchapter" class="overlay" lang="he">
+	<a class="close">×</a>
+	<a class="mg" target="_blank"></a>
+	<div id="fullchapter-title"></div>
+	<div class="inner" tabindex=-1>
+		<div class="content">
+			<div class="content-he" lang="he" dir="rtl"></div>
+			<div class="content-en" lang="en" dir="ltr"></div>
+		</div>
+	</div>
+</div>
+<div id="keyboard" style="display:none">
+	<span>א</span><span>ב</span><span>ג</span><span>ד</span><span>ה</span><span>ו</span><span>ז</span><span>ח</span><span>ט</span><span>י</span><span>כ</span><span>ך</span><span>ל</span><span>מ</span><span>ם</span><span>נ</span><span>ן</span><span>ס</span><span>ע</span><span>פ</span><span>ף</span><span>צ</span><span>ץ</span><span>ק</span><span>ר</span><span>ש</span><span>ת</span><!--
+	--><span class="depends depends-2 depends-3"><span class="standard">'</span><span class="texts">:</span></span><!--
+	--><span class="depends depends-2 depends-3"><span class="standard">"</span><span class="texts">-</span></span><!--
+	--><span class="backspace" data-text="_backspace_" data-title-he="מחק לאחור" data-title-en="Backspace"><span class="word-en">Bksp</span></span><!--
+	--><span class="space"></span><!--
+	--><span data-text="_delete_" data-title-he="מחק" data-title-en="Delete"><span class="word-en">Del</span></span><!--
+	--><span class="depends depends-4"><span class="standard">'</span><span class="texts">:</span></span><!--
+	--><span class="depends depends-4"><span class="standard">"</span><span class="texts">-</span></span><!--
+	--><span class="search"><span class="word"><span class="standard">חפש</span><span class="texts">הצג</span></span></span>
+</div>
+<div id="highlight-color-box" class="popup popover bottom bottom-or-top">
+	<div class="popover-content dropdown">
+		<aside>
+				<span class="highlight-title"><span class="mg-lang-he">צבע</span><span class="mg-lang-en">Highlight</span></span>
+				<div style="top:16.67%;left:6.25%"><input type="color"/></div>
+				<div style="top:16.67%;left:37.5%"><input type="color"/></div>
+				<div style="top:16.67%;left:68.75%"><input type="color"/></div>
+				<div style="top:44.44%;left:6.25%"><input type="color"/></div>
+				<div style="top:44.44%;left:37.5%"><input type="color"/></div>
+				<div style="top:44.44%;left:68.75%"><input type="color"/></div>
+				<div id="erase-selection-highlighting" style="top:72.22%;left:6.25%"></div>
+				<div id="toggle-edit-colors" style="top:72.22%;left:37.5%"><div class="mg-lang-he">ערוך</div><div class="mg-lang-en">Edit</div><div class="mg-lang-he save">שמור</div><div class="mg-lang-en save">Save</div></div>
+				<div id="erase-all-highlighting" style="top:72.22%;left:68.75%"></div>
+				<div id="close-palette" class="close" style="top:1px;right:1px"></div>
+		</aside>
+	</div>
+</div>
+<div id="working">
+</div>
+<script>
+window.MG_baseState = {
+	version: 'aht-1.0014',
+};
+</script>
+<script src="/site.s.4.min.js"></script>
+<script src="//alhatorah.org/Home/ref.php" type="text/javascript"></script>
+<script src="/site.dw.12.min.js"></script>
+<script src="/site.d.6.min.js"></script>
+
+<!-- Google tag (gtag.js) -->
+<!--<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJ00PHWLRK"></script>
+<script>window.dataLayer = window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js', new Date());gtag('config', 'G-ZJ00PHWLRK');</script>-->
+<script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-56162fab6194cc87" async="async"></script>
+</body></html>

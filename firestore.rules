@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /quiz_submissions/{docId} {
+      // כל תלמיד יכול לשלוח הגשה חדשה עם שדות תקינים בלבד (ללא קריאה של הגשות של אחרים)
+      allow create: if request.resource.data.keys().hasAll([
+                        'quizId', 'studentName', 'score', 'total', 'submittedAtIso'
+                      ])
+                    && request.resource.data.quizId is string
+                    && request.resource.data.studentName is string
+                    && request.resource.data.studentName.size() >= 2
+                    && request.resource.data.studentName.size() <= 120
+                    && request.resource.data.score is number
+                    && request.resource.data.total is number
+                    && request.resource.data.score >= 0
+                    && request.resource.data.score <= request.resource.data.total;
+
+      // רק מרצה מחובר ב-Firebase Auth יכול לקרוא או למחוק הגשות
+      // מומלץ להחליף לכתובת המייל האישית שלך במקום בדיקת signedIn בלבד:
+      // allow read, delete: if request.auth != null && request.auth.token.email == 'YOUR_EMAIL@herzog.ac.il';
+      allow read, delete: if request.auth != null;
+
+      // לא מאפשרים עריכה של הגשה קיימת
+      allow update: if false;
+    }
+  }
+}
