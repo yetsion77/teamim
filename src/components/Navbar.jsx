@@ -2,7 +2,7 @@ import React from 'react';
 
 export function Navbar({ activeTab, onSelectTab, onOpenFontModal, currentFont, completedLessonsCount, completedVersesCount }) {
   const tabs = [
-    { id: 'etnachta', label: 'איפה החציה?', icon: '🎯', badge: '75 פסוקים' },
+    { id: 'etnachta', label: 'איפה החציה?', icon: '🎯', badge: '68 פסוקים' },
     { id: 'quiz', label: 'חידוני שיעור', icon: '🎬', badge: 'שיעור 1' },
     { id: 'lab', label: 'מעבדת חלוקה', icon: '🔬' },
     { id: 'course', label: 'קורס מודרך', icon: '🎓', badge: completedLessonsCount > 0 ? `${completedLessonsCount}/7` : null },

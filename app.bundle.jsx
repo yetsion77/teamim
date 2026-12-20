@@ -759,7 +759,7 @@ function findVerse(sefer, perek, pasuk) {
 // ====================
 // File: src/data/etnachtaVersesData.js
 // ====================
-// מאגר מקיף של 75 פסוקים מכל חלקי התנ"ך לאימון במציאת החציה הראשית (האתנחתא)
+// מאגר מקיף של 68 פסוקים מכל חלקי התנ"ך לאימון במציאת החציה הראשית (האתנחתא)
 // מנוקד בדייקנות עם ניקוד מלא, מופרד לטקסט ללא טעמים לעומת טקסט מוטעם מלא, אינדקס חציה והסבר תחבירי
 
 const ETNACHTA_VERSES = [
@@ -888,24 +888,6 @@ const ETNACHTA_VERSES = [
     etnachtaIndex: 7,
     etnachtaWord: 'אֹתוֹ',
     explanation: 'החצי הראשון מדגיש את בריאת האדם בצלם אלוהים ("ברא אתו"), והחצי השני מציג את השניות המינית של האנושות: "זכר ונקבה ברא אתם".'
-  },
-  {
-    id: 'bereshit-2-1',
-    seferHe: 'בראשית',
-    sefer: 'Bereshit',
-    perek: 2,
-    perekHe: 'ב',
-    pasuk: 1,
-    pasukHe: 'א',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'וַיְכֻלּ֛וּ הַשָּׁמַ֥יִם וְהָאָ֖רֶץ וְכָל־צְבָאָֽם׃',
-    textClean: 'וַיְכֻלּוּ הַשָּׁמַיִם וְהָאָרֶץ וְכָל־צְבָאָם׃',
-    wordsWithTeamim: ['וַיְכֻלּ֛וּ', 'הַשָּׁמַ֥יִם', 'וְהָאָ֖רֶץ', 'וְכָל־צְבָאָֽם׃'],
-    cleanWords: ['וַיְכֻלּוּ', 'הַשָּׁמַיִם', 'וְהָאָרֶץ', 'וְכָל־צְבָאָם׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק קצרצר ללא אתנחתא! טיפחא על "וְהָאָ֖רֶץ" מובילה ישירות לסילוק.'
   },
   {
     id: 'bereshit-2-2',
@@ -1286,24 +1268,6 @@ const ETNACHTA_VERSES = [
     explanation: 'החצי הראשון מציג את הקריאה הכפולה "מי כמכה", והחצי השני חותם בתיאור מעשיו הנשגבים: "נורא תהלת עשה פלא".'
   },
   {
-    id: 'shemot-15-18',
-    seferHe: 'שמות',
-    sefer: 'Shemot',
-    perek: 15,
-    perekHe: 'טו',
-    pasuk: 18,
-    pasukHe: 'יח',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'יְהוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃',
-    textClean: 'יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד׃',
-    wordsWithTeamim: ['יְהוָ֥ה ׀', 'יִמְלֹ֖ךְ', 'לְעֹלָ֥ם', 'וָעֶֽד׃'],
-    cleanWords: ['יְהוָה', 'יִמְלֹךְ', 'לְעֹלָם', 'וָעֶד׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק מיוחד נוסף ללא אתנחתא! מונח לגרמיה ("יהוה ׀"), טיפחא ("ימלך") וסילוק ("לעלם ועד").'
-  },
-  {
     id: 'shemot-20-2',
     seferHe: 'שמות',
     sefer: 'Shemot',
@@ -1320,24 +1284,6 @@ const ETNACHTA_VERSES = [
     etnachtaIndex: 2,
     etnachtaWord: 'אֱלֹהֶיךָ',
     explanation: 'הדיבר הראשון: החצי הראשון מצהיר על האדונות האלוהית ("אנכי ה\' אלהיך"), והחצי השני על מעשה הגאולה ההיסטורי ממצרים.'
-  },
-  {
-    id: 'shemot-20-8',
-    seferHe: 'שמות',
-    sefer: 'Shemot',
-    perek: 20,
-    perekHe: 'כ',
-    pasuk: 8,
-    pasukHe: 'ח',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'זָכ֛וֹר אֶת־י֥וֹם הַשַּׁבָּ֖ת לְקַדְּשֽׁוֹ׃',
-    textClean: 'זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ׃',
-    wordsWithTeamim: ['זָכ֛וֹר', 'אֶת־י֥וֹם', 'הַשַּׁבָּ֖ת', 'לְקַדְּשֽׁוֹ׃'],
-    cleanWords: ['זָכוֹר', 'אֶת־יוֹם', 'הַשַּׁבָּת', 'לְקַדְּשׁוֹ׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק מצוות השבת - קצרצר ללא אתנחתא! תביר ("זכור"), טיפחא ("השבת") וסילוק ("לקדשו").'
   },
   {
     id: 'shemot-20-12',
@@ -1500,60 +1446,6 @@ const ETNACHTA_VERSES = [
     etnachtaIndex: 8,
     etnachtaWord: 'לְכָל־יֹשְׁבֶיהָ',
     explanation: 'החצי הראשון מכריז על שנת היובל וקריאת דרור לכל יושבי הארץ, והחצי השני מפרט את השבת כל איש לאחוזתו ולמשפחתו.'
-  },
-  {
-    id: 'bamidbar-6-24',
-    seferHe: 'במדבר',
-    sefer: 'Bamidbar',
-    perek: 6,
-    perekHe: 'ו',
-    pasuk: 24,
-    pasukHe: 'כד',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'יְבָרֶכְךָ֥ יְהוָ֖ה וְיִשְׁמְרֶֽךָ׃',
-    textClean: 'יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ׃',
-    wordsWithTeamim: ['יְבָרֶכְךָ֥', 'יְהוָ֖ה', 'וְיִשְׁמְרֶֽךָ׃'],
-    cleanWords: ['יְבָרֶכְךָ', 'יְהוָה', 'וְיִשְׁמְרֶךָ׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק קצרצר ומיוחד ללא אתנחתא! טיפחא על "יהוה" וסילוק על "וישמרך".'
-  },
-  {
-    id: 'bamidbar-6-25',
-    seferHe: 'במדבר',
-    sefer: 'Bamidbar',
-    perek: 6,
-    perekHe: 'ו',
-    pasuk: 25,
-    pasukHe: 'כה',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'יָאֵ֨ר יְהוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִירֻחֻנֶּֽךָּ׃',
-    textClean: 'יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִירֻחֻנֶּךָּ׃',
-    wordsWithTeamim: ['יָאֵ֨ר', 'יְהוָ֧ה ׀', 'פָּנָ֛יו', 'אֵלֶ֖יךָ', 'וִירֻחֻנֶּֽךָּ׃'],
-    cleanWords: ['יָאֵר', 'יְהוָה', 'פָּנָיו', 'אֵלֶיךָ', 'וִירֻחֻנֶּךָּ׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק ברכת כהנים ב\' ללא אתנחתא: תביר ב"פניו", טיפחא ב"אליך" וסילוק ב"ויחנך".'
-  },
-  {
-    id: 'bamidbar-6-26',
-    seferHe: 'במדבר',
-    sefer: 'Bamidbar',
-    perek: 6,
-    perekHe: 'ו',
-    pasuk: 26,
-    pasukHe: 'כו',
-    category: 'תורה',
-    difficulty: 'קל',
-    text: 'יִשָּׂ֨א יְהוָ֥ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃',
-    textClean: 'יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם׃',
-    wordsWithTeamim: ['יִשָּׂ֨א', 'יְהוָ֥ה ׀', 'פָּנָ֛יו', 'אֵלֶ֖יךָ', 'וְיָשֵׂ֥ם', 'לְךָ֖', 'שָׁלֽוֹם׃'],
-    cleanWords: ['יִשָּׂא', 'יְהוָה', 'פָּנָיו', 'אֵלֶיךָ', 'וְיָשֵׂם', 'לְךָ', 'שָׁלוֹם׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'פסוק ברכת כהנים ג\' ללא אתנחתא: חותם את הברכה בברכת השלום.'
   },
   {
     id: 'bamidbar-10-35',
@@ -2058,24 +1950,6 @@ const ETNACHTA_VERSES = [
     etnachtaIndex: 5,
     etnachtaWord: 'מֵאַחֲרָיִךְ',
     explanation: 'החצי הראשון הוא בקשת רות שלא לעוזבה, והחצי השני הוא שבועת הנאמנות והגיור המפורסמת: "עמך עמי ואלהיך אלהי".'
-  },
-  {
-    id: 'kohelet-1-2',
-    seferHe: 'קהלת',
-    sefer: 'Kohelet',
-    perek: 1,
-    perekHe: 'א',
-    pasuk: 2,
-    pasukHe: 'ב',
-    category: 'מגילות',
-    difficulty: 'קל',
-    text: 'הֲבֵ֤ל הֲבָלִים֙ אָמַ֣ר קֹהֶ֔לֶת הֲבֵ֥ל הֲבָלִ֖ים הַכֹּ֥ל הָֽבֶל׃',
-    textClean: 'הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת הֲבֵל הֲבָלִים הַכֹּל הָבֶל׃',
-    wordsWithTeamim: ['הֲבֵ֤ל', 'הֲבָלִים֙', 'אָמַ֣ר', 'קֹהֶ֔לֶת', 'הֲבֵ֥ל', 'הֲבָלִ֖ים', 'הַכֹּ֥ל', 'הָֽבֶל׃'],
-    cleanWords: ['הֲבֵל', 'הֲבָלִים', 'אָמַר', 'קֹהֶלֶת', 'הֲבֵל', 'הֲבָלִים', 'הַכֹּל', 'הָבֶל׃'],
-    etnachtaIndex: -1,
-    etnachtaWord: '',
-    explanation: 'החצי הראשון פותח בציטוט דברי קהלת, והחצי השני חותם במסקנה הכוללת: "הבל הבלים הכל הבל".'
   },
   {
     id: 'kohelet-3-1',
@@ -4035,7 +3909,7 @@ function FontSettingsModal({
 
 function Navbar({ activeTab, onSelectTab, onOpenFontModal, currentFont, completedLessonsCount, completedVersesCount }) {
   const tabs = [
-    { id: 'etnachta', label: 'איפה החציה?', icon: '🎯', badge: '75 פסוקים' },
+    { id: 'etnachta', label: 'איפה החציה?', icon: '🎯', badge: '68 פסוקים' },
     { id: 'quiz', label: 'חידוני שיעור', icon: '🎬', badge: 'שיעור 1' },
     { id: 'lab', label: 'מעבדת חלוקה', icon: '🔬' },
     { id: 'course', label: 'קורס מודרך', icon: '🎓', badge: completedLessonsCount > 0 ? `${completedLessonsCount}/7` : null },
