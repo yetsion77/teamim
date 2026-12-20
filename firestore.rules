@@ -15,10 +15,9 @@ service cloud.firestore {
                     && request.resource.data.score >= 0
                     && request.resource.data.score <= request.resource.data.total;
 
-      // רק מרצה מחובר ב-Firebase Auth יכול לקרוא או למחוק הגשות
-      // מומלץ להחליף לכתובת המייל האישית שלך במקום בדיקת signedIn בלבד:
-      // allow read, delete: if request.auth != null && request.auth.token.email == 'YOUR_EMAIL@herzog.ac.il';
-      allow read, delete: if request.auth != null;
+      // רק המרצה המחובר ב-Firebase Auth יכול לקרוא או למחוק הגשות
+      allow read, delete: if request.auth != null
+                          && request.auth.token.email == 'yetsion@gmail.com';
 
       // לא מאפשרים עריכה של הגשה קיימת
       allow update: if false;
