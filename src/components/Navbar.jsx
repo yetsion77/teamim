@@ -3,7 +3,7 @@ import React from 'react';
 export function Navbar({ activeTab, onSelectTab, onOpenFontModal, currentFont, completedLessonsCount, completedVersesCount }) {
   const tabs = [
     { id: 'etnachta', label: 'איפה החציה?', icon: '🎯', badge: '68 פסוקים' },
-    { id: 'quiz', label: 'חידוני שיעור', icon: '🎬', badge: '3 חידונים' },
+    { id: 'quiz', label: 'חידוני שיעור', icon: '🎬', badge: '4 חידונים' },
     { id: 'lab', label: 'מעבדת חלוקה', icon: '🔬' },
     { id: 'course', label: 'קורס מודרך', icon: '🎓', badge: completedLessonsCount > 0 ? `${completedLessonsCount}/7` : null },
     { id: 'exercises', label: 'תרגילים ומשימות', icon: '📝', badge: completedVersesCount > 0 ? `${completedVersesCount}` : null },
